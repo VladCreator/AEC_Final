@@ -1,0 +1,35 @@
+{
+  "skills": {
+    "calcular_puntajes": {
+      "instrucciones_sha256": "cdce730161d33ab3d0025fd66966742658cae090f7a6cc29b292da7835707a65",
+      "manifest_sha256": "5b827942fd86738813fb1f715ecb89e8bdc2692fb62f1b563dc8f18a57fccb0a",
+      "version": 1
+    },
+    "calificar_respuestas": {
+      "instrucciones_sha256": "845908da2b6c3018dbc46868b658b833df42ea0624253fb30bd75e463da88916",
+      "manifest_sha256": "b98ab6e6b44736e0d156264425a0d7c17ffb39f9e510c9ef4f467e89cbc2c1e4",
+      "version": 1
+    },
+    "detectar_patrones": {
+      "instrucciones_sha256": "065f3e6c658ebf1249cd5d7a8682b1006a1374cfbafa3c7a66ad8fad50bb7461",
+      "manifest_sha256": "aa5430c647b2f6ce8cb0127d92ab2892944e8aa6ca09160b7d109da484803870",
+      "version": 1
+    },
+    "leer_banco_preguntas": {
+      "instrucciones_sha256": "b4f889b30828f51a421fb4666c51122be3cd8d37749feb1db12ea504a05ed085",
+      "manifest_sha256": "a7b306c1b9b6c0432b11ebbaea04f714731f12a4a8c17eb0ff81248b9a7a2b1f",
+      "version": 1
+    },
+    "notificar_docente": {
+      "instrucciones_sha256": "1689fa31567923603d3231192dc6bd5c01a99404c1acdaf810dbb7992fb306b9",
+      "manifest_sha256": "ffa02210d75722254a987827f32f6c050d77f6f8c844daf6e62f5ea99ab9a00c",
+      "version": 1
+    },
+    "registrar_calificacion": {
+      "instrucciones_sha256": "8c5be1bd900bf1d34254ee237bae221f57ed466c52061e8a716bb011b6fc132a",
+      "manifest_sha256": "7a889ec42c16c89171e33c8fc341b2882c449f0c3795a8e54605dbc08c32d5c9",
+      "version": 1
+    }
+  },
+  "version": 1
+}

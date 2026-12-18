@@ -1,0 +1,426 @@
+AEC Local · agente evaluador de ciencias
+  Modelo: Qwen/Qwen3-4B-Instruct-2507 · OpenVINO IR INT4
+  Dispositivo: CPU · red externa bloqueada: sí
+  Modo: por alumno · identificador de corrida: full-20-2026-12-19
+Cargando modelo local...
+Modelo cargado en 43.48 s
+Planificando acciones para 20 alumnos...
+→ Detectar patrones de error, Preparar el registro de la calificación
+[1/20] Calificando ALU-001 (5 respuestas)...
+    Estudiante ALU-001 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-001: aprobado
+[2/20] Calificando ALU-002 (5 respuestas)...
+    Estudiante ALU-002 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Identificó roles generales de ATP y NAD+, pero no diferenció sus funciones específicas: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle estructural y mecanismo de acción en el metabolismo.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias clave: ribosa vs desoxiribosa, una cadena vs dos, y bases específicas. No se justificó cómo estas diferencias determinan sus funciones respectivas.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Sugirió que los buffers mantienen el pH para enzimas, pero no explicó el mecanismo de captura o liberación de protones. La justificación es superficial y no se describió el equilibrio ácido-base en sistemas biológicos.
+    ALU-002: aprobado
+[3/20] Calificando ALU-003 (5 respuestas)...
+    Estudiante ALU-003 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura o función. No hay razonamiento científico ni justificación de por qué se distinguen. La afirmación de que la proteína queda rígida es incorrecta y no está respaldada por evidencia. Falta completamente el procedimiento y la justificación necesaria.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta no define el sitio activo ni explica su función en la catalización. Se dice que es la zona que se 'destruye' al unirse al sustrato, lo cual es falso; no hay razonamiento ni explicación de cómo se activa la enzima. No hay procedimiento ni justificación científica. La afirmación es errónea y no cumple con el contenido requerido.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se confunden ATP y NAD+ como moléculas idénticas. No se describen sus roles específicos en el metabolismo. No hay razonamiento ni explicación de cómo cada uno contribuye a procesos energéticos. La respuesta es errónea y carece de procedimiento, resultado y justificación científica.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se dan errores estructurales: el ARN no tiene timina, el ADN no tiene uracilo, y el ARN no es doble cadena en la mayoría de los casos. La afirmación de que el ARN 'salga del núcleo' es inexacta. No hay base científica ni justificación. La respuesta es errónea y no muestra razonamiento ni precisión estructural.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica cómo actúan ni su función en la estabilidad de enzimas. La afirmación de que evitan la desnaturalización es parcial y no está justificada. Falta procedimiento, justificación y precisión científica.
+    ALU-003: aprobado
+[4/20] Calificando ALU-004 (5 respuestas)...
+    Estudiante ALU-004 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-004: aprobado
+[5/20] Calificando ALU-005 (5 respuestas)...
+    Estudiante ALU-005 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó el sitio activo como lugar donde el sustrato reacciona, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. La justificación era superficial y no se vinculó con el mecanismo de catalización.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Señaló que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o electrones.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Identificó diferencias en función (ADN como almacenamiento, ARN como mensajero), pero no mencionó diferencias estructurales clave: ribosa vs desoxirribosa, una cadena vs dos, y bases nitrogenadas. La justificación no conectó estructura con función biológica.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Aportó que los buffers estabilizan el pH para enzimas, pero no explicó el mecanismo de captura de protones ni cómo equilibran [H⁺] y [OH⁻]. La justificación era vaga y no se fundamentó en equilibrio ácido-base.
+    ALU-005: aprobado
+[6/20] Calificando ALU-006 (5 respuestas)...
+    Estudiante ALU-006 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es incorrecto. No explica la función catalítica ni el mecanismo de acción. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea; el sitio activo no se destruye. Falta el procedimiento y la explicación de la función catalítica.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta confunde ATP y NAD+ como moléculas idénticas. No se explica el papel específico de cada uno en el metabolismo. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra comprensión de sus roles distintos en reacciones oxidativas y de síntesis.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta presenta errores estructurales: el ARN no tiene uracilo, el ADN no es una sola cadena, y el ARN no tiene doble cadena. Afirma funciones incorrectas (salir del núcleo). No hay razonamiento ni justificación de cómo la estructura determina la función. La información es errónea y no explica la relación entre estructura y función biológica.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que los buffers mantienen el pH en 7.0 exacto, lo cual es exagerado y no científico. No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación. La afirmación de que el pH es 'siempre 7.0' es falsa; el rango fisiológico es 7.35-7.45. Falta el procedimiento y el contexto biológico.
+    ALU-006: aprobado
+[7/20] Calificando ALU-007 (5 respuestas)...
+    Estudiante ALU-007 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-007: aprobado
+[8/20] Calificando ALU-008 (5 respuestas)...
+    Estudiante ALU-008 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no describió mecanismos como la reducción de energía de activación ni el papel de la afinidad enzima-sustrato. La explicación era descriptiva, no funcional ni mecanística. Faltó justificación sobre cómo se conserva la enzima durante la reacción.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. No se explica el mecanismo de transferencia de grupos o cómo cada uno contribuye a reacciones específicas. La justificación era vaga y no científica.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. No se relacionó claramente la estructura con la función de almacenamiento o traducción.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Señaló la importancia de los buffers para el pH enzimático, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo los buffers equilibran [H⁺] y [OH⁻] mediante equilibrios ácido-base. La justificación era superficial y no científica.
+    ALU-008: aprobado
+[9/20] Calificando ALU-009 (5 respuestas)...
+    Estudiante ALU-009 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos tipos de enlaces en proteínas. Falta completamente el procedimiento, la justificación y el enfoque científico necesario.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona un 'sitio activo' que 'se destruye' al chocar con el sustrato, lo cual es incorrecto. No explica la función del sitio activo ni el mecanismo de catalización. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea y no refleja el proceso de catalisis.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta equivaoca al decir que ATP y NAD+ son 'lo mismo'. No se diferencian ni se explica su papel específico en el metabolismo. No hay procedimiento ni justificación. La afirmación de que son 'dos nombres para la misma molécula' es falsa y no muestra conocimiento funcional.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta presenta errores estructurales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni explicación de cómo la estructura determina la función. La información es errónea y no respalda la justificación científica.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación científica. La afirmación es simplista y errónea.
+    ALU-009: aprobado
+[10/20] Calificando ALU-010 (5 respuestas)...
+    Estudiante ALU-010 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-010: aprobado
+[11/20] Calificando ALU-011 (5 respuestas)...
+    Estudiante ALU-011 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó el sitio activo como lugar donde el sustrato reacciona, acertando su función general, pero no explicó mecanismos como la reducción de energía de activación ni la preservación de la enzima mediante el mecanismo de sustrato. La justificación era insuficiente.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones clave: ATP como fuente de energía y NAD+ como coenzima en reacciones redox. Falta detalle en el mecanismo de acción y justificación de su papel en procesos energéticos.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Dio diferencias generales entre ADN y ARN (función y copia), pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (T vs U), y número de cadenas. No se vincularon claramente estas diferencias con sus funciones respectivas.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Aportó que los buffers mantienen el pH, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo actúan como sistemas de equilibrio ácido-base, ni su importancia en la estabilidad de moléculas biológicas.
+    ALU-011: aprobado
+[12/20] Calificando ALU-012 (5 respuestas)...
+    Estudiante ALU-012 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona un 'sitio activo' que se 'destruye' al chocar con el sustrato, lo cual es incorrecto. No explica el mecanismo de acción de la enzima ni el papel del sitio activo en la catalización. No hay razonamiento ni justificación científica. La afirmación de liberar energía es errónea y no refleja la función real del sitio activo.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta confunde ATP y NAD+ como moléculas idénticas. No explica diferencias estructurales ni funciones específicas. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra conocimiento del papel de cada molécula en el metabolismo celular.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta presenta errores estructurales fundamentales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni justificación de cómo la estructura determina la función. La afirmación de que el ARN 'salga del núcleo' es inexacta y no explica el papel de cada nucleótido.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización de enzimas. No hay razonamiento ni justificación científica. La afirmación de que el pH debe ser 'exacto' es simplista y errónea.
+    ALU-012: aprobado
+[13/20] Calificando ALU-013 (5 respuestas)...
+    Estudiante ALU-013 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-013: aprobado
+[14/20] Calificando ALU-014 (5 respuestas)...
+    Estudiante ALU-014 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el mantenimiento de la enzima después de la reacción. La justificación era insuficiente.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Señaló diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. La justificación no vinculó estructura con función.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Explicó la importancia de los buffers para mantener el pH en enzimas, pero no describió el mecanismo de captura de protones ni cómo los buffers equilibran [H⁺] y [OH⁻]. La explicación era superficial y no demostraba comprensión del equilibrio ácido-base.
+    ALU-014: aprobado
+[15/20] Calificando ALU-015 (5 respuestas)...
+    Estudiante ALU-015 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura. No hay razonamiento científico ni justificación de por qué uno es más estable o funcional que el otro. La afirmación de que la proteína queda rígida es errónea y no se fundamenta en procesos biológicos reales.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se describe el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es falso. No se explica el mecanismo de catalización ni el papel de la unión en la actividad enzimática. Falta cualquier razonamiento científico o justificación sobre la función del sitio activo.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que ATP y NAD+ son la misma molécula, lo cual es incorrecto. No se describen sus funciones específicas ni su papel en reacciones energéticas. No hay procedimiento ni justificación científica sobre sus roles en el metabolismo.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay referencia a la estructura, función o relación con el proceso de transcripción o traducción.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se dice que los buffers mantienen el pH exacto en 7.0, lo cual es exagerado y no científico. No se explica cómo actúan ni su papel en mantener el equilibrio pH en células. No hay razonamiento sobre el equilibrio ácido-base ni el mecanismo de amortiguación.
+    ALU-015: aprobado
+[16/20] Calificando ALU-016 (5 respuestas)...
+    Estudiante ALU-016 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-016: aprobado
+[17/20] Calificando ALU-017 (5 respuestas)...
+    Estudiante ALU-017 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Señaló funciones generales de ATP y NAD+, pero no diferenció su rol en reacciones energéticas (ATP como fuente de energía) vs. transferencia de grupos (NAD+ como coenzima). Faltó detalle en el contexto metabólico específico.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Identificó diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi- vs. ribosa), número de cadenas y bases. No se justificó cómo estas diferencias determinan sus funciones respectivas.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Dio una función general de los buffers en el pH biológico, pero no explicó el mecanismo de captura o liberación de protones. La justificación era superficial y no se conectó con el equilibrio ácido-base en sistemas biológicos.
+    ALU-017: aprobado
+[18/20] Calificando ALU-018 (5 respuestas)...
+    Estudiante ALU-018 — promedio 0.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero confunde su función en proteínas: los covalentes unen aminoácidos, mientras que los no covalentes no tienen esa función. No se explica el razonamiento ni se justifica el papel de cada enlace en la estructura de proteínas. Falta claridad en el procedimiento y en la relación con la rigidez de la proteína.
+      Ejercicio 2: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: La respuesta no define el sitio activo de una enzima ni explica su función en la catalización. Afirma que es la zona que se 'destruye' al unirse al sustrato, lo cual es erróneo. No hay razonamiento ni justificación científica. El enunciado es inexacto y no refleja el mecanismo de unión específica y reversible.
+      Ejercicio 3: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se afirma que ATP y NAD+ son la misma molécula, lo cual es falso. No se describen sus roles distintos en el metabolismo. No hay procedimiento ni justificación. La respuesta es errónea y no muestra conocimiento de sus funciones específicas en reacciones energéticas.
+      Ejercicio 4: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay comparación clara ni justificación de cómo la estructura determina la función. La respuesta es errónea y no cumple el contexto biológico.
+      Ejercicio 5: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: Se dice que los buffers mantienen el pH en 7.0 exacto, lo cual es impreciso (el pH sanguíneo varía ligeramente). No se explica el mecanismo de acción de los buffers ni su importancia en mantener el equilibrio iónico. La justificación es nula y la afirmación es exagerada.
+    ALU-018: aprobado
+[19/20] Calificando ALU-019 (5 respuestas)...
+    Estudiante ALU-019 — promedio 10.0/10
+      Ejercicio 1: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 2: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 3: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 4: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+      Ejercicio 5: Procedimiento 4/4, Resultado 3/3, Justificación 3/3, Total 10/10
+    ALU-019: aprobado
+[20/20] Calificando ALU-020 (5 respuestas)...
+    Estudiante ALU-020 — promedio 3.0/10
+      Ejercicio 1: Procedimiento 0/4, Resultado 0/3, Justificación 0/3, Total 0/10
+        Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica.
+      Ejercicio 2: Procedimiento 1/4, Resultado 1/3, Justificación 0/3, Total 2/10
+        Retroalimentación: Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el papel de la afinidad enzima-sustrato. La justificación era insuficiente.
+      Ejercicio 3: Procedimiento 2/4, Resultado 1/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía.
+      Ejercicio 4: Procedimiento 2/4, Resultado 2/3, Justificación 1/3, Total 5/10
+        Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero no mencionó diferencias clave como ribosa vs desoxirribosa, bases (U vs T) ni número de cadenas. La explicación era genérica y no vinculada a su función biológica.
+      Ejercicio 5: Procedimiento 1/4, Resultado 2/3, Justificación 1/3, Total 4/10
+        Retroalimentación: Sabía que los buffers estabilizan el pH, pero no describió cómo capturan o liberan protones mediante pares ácido-base. La justificación era superficial y no mostraba el equilibrio químico involucrado.
+    ALU-020: aprobado
+Calculando totales y patrones del grupo...
+
+Identificador de corrida: full-20-2026-12-19
+Validación de la lista oficial: OK 20/20 · aprobados 20/20
+Acciones planificadas: Detectar patrones de error; Preparar el registro de la calificación
+
+Calificación preliminar (100 respuestas):
+  Alumno     Ejercicio   Procedimiento   Resultado   Justificación   Total
+  ALU-001    1           4/4             3/3         3/3             10/10
+  ALU-001    2           4/4             3/3         3/3             10/10
+  ALU-001    3           4/4             3/3         3/3             10/10
+  ALU-001    4           4/4             3/3         3/3             10/10
+  ALU-001    5           4/4             3/3         3/3             10/10
+  ALU-002    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+  ALU-002    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático.
+  ALU-002    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó roles generales de ATP y NAD+, pero no diferenció sus funciones específicas: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle estructural y mecanismo de acción en el metabolismo.
+  ALU-002    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias clave: ribosa vs desoxiribosa, una cadena vs dos, y bases específicas. No se justificó cómo estas diferencias determinan sus funciones respectivas.
+  ALU-002    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Sugirió que los buffers mantienen el pH para enzimas, pero no explicó el mecanismo de captura o liberación de protones. La justificación es superficial y no se describió el equilibrio ácido-base en sistemas biológicos.
+  ALU-003    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura o función. No hay razonamiento científico ni justificación de por qué se distinguen. La afirmación de que la proteína queda rígida es incorrecta y no está respaldada por evidencia. Falta completamente el procedimiento y la justificación necesaria.
+  ALU-003    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta no define el sitio activo ni explica su función en la catalización. Se dice que es la zona que se 'destruye' al unirse al sustrato, lo cual es falso; no hay razonamiento ni explicación de cómo se activa la enzima. No hay procedimiento ni justificación científica. La afirmación es errónea y no cumple con el contenido requerido.
+  ALU-003    3           0/4             0/3         0/3             0/10
+      Retroalimentación: Se confunden ATP y NAD+ como moléculas idénticas. No se describen sus roles específicos en el metabolismo. No hay razonamiento ni explicación de cómo cada uno contribuye a procesos energéticos. La respuesta es errónea y carece de procedimiento, resultado y justificación científica.
+  ALU-003    4           0/4             0/3         0/3             0/10
+      Retroalimentación: Se dan errores estructurales: el ARN no tiene timina, el ADN no tiene uracilo, y el ARN no es doble cadena en la mayoría de los casos. La afirmación de que el ARN 'salga del núcleo' es inexacta. No hay base científica ni justificación. La respuesta es errónea y no muestra razonamiento ni precisión estructural.
+  ALU-003    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica cómo actúan ni su función en la estabilidad de enzimas. La afirmación de que evitan la desnaturalización es parcial y no está justificada. Falta procedimiento, justificación y precisión científica.
+  ALU-004    1           4/4             3/3         3/3             10/10
+  ALU-004    2           4/4             3/3         3/3             10/10
+  ALU-004    3           4/4             3/3         3/3             10/10
+  ALU-004    4           4/4             3/3         3/3             10/10
+  ALU-004    5           4/4             3/3         3/3             10/10
+  ALU-005    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+  ALU-005    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó el sitio activo como lugar donde el sustrato reacciona, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. La justificación era superficial y no se vinculó con el mecanismo de catalización.
+  ALU-005    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Señaló que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o electrones.
+  ALU-005    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Identificó diferencias en función (ADN como almacenamiento, ARN como mensajero), pero no mencionó diferencias estructurales clave: ribosa vs desoxirribosa, una cadena vs dos, y bases nitrogenadas. La justificación no conectó estructura con función biológica.
+  ALU-005    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Aportó que los buffers estabilizan el pH para enzimas, pero no explicó el mecanismo de captura de protones ni cómo equilibran [H⁺] y [OH⁻]. La justificación era vaga y no se fundamentó en equilibrio ácido-base.
+  ALU-006    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas.
+  ALU-006    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es incorrecto. No explica la función catalítica ni el mecanismo de acción. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea; el sitio activo no se destruye. Falta el procedimiento y la explicación de la función catalítica.
+  ALU-006    3           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta confunde ATP y NAD+ como moléculas idénticas. No se explica el papel específico de cada uno en el metabolismo. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra comprensión de sus roles distintos en reacciones oxidativas y de síntesis.
+  ALU-006    4           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta presenta errores estructurales: el ARN no tiene uracilo, el ADN no es una sola cadena, y el ARN no tiene doble cadena. Afirma funciones incorrectas (salir del núcleo). No hay razonamiento ni justificación de cómo la estructura determina la función. La información es errónea y no explica la relación entre estructura y función biológica.
+  ALU-006    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que los buffers mantienen el pH en 7.0 exacto, lo cual es exagerado y no científico. No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación. La afirmación de que el pH es 'siempre 7.0' es falsa; el rango fisiológico es 7.35-7.45. Falta el procedimiento y el contexto biológico.
+  ALU-007    1           4/4             3/3         3/3             10/10
+  ALU-007    2           4/4             3/3         3/3             10/10
+  ALU-007    3           4/4             3/3         3/3             10/10
+  ALU-007    4           4/4             3/3         3/3             10/10
+  ALU-007    5           4/4             3/3         3/3             10/10
+  ALU-008    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+  ALU-008    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no describió mecanismos como la reducción de energía de activación ni el papel de la afinidad enzima-sustrato. La explicación era descriptiva, no funcional ni mecanística. Faltó justificación sobre cómo se conserva la enzima durante la reacción.
+  ALU-008    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. No se explica el mecanismo de transferencia de grupos o cómo cada uno contribuye a reacciones específicas. La justificación era vaga y no científica.
+  ALU-008    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. No se relacionó claramente la estructura con la función de almacenamiento o traducción.
+  ALU-008    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Señaló la importancia de los buffers para el pH enzimático, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo los buffers equilibran [H⁺] y [OH⁻] mediante equilibrios ácido-base. La justificación era superficial y no científica.
+  ALU-009    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos tipos de enlaces en proteínas. Falta completamente el procedimiento, la justificación y el enfoque científico necesario.
+  ALU-009    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona un 'sitio activo' que 'se destruye' al chocar con el sustrato, lo cual es incorrecto. No explica la función del sitio activo ni el mecanismo de catalización. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea y no refleja el proceso de catalisis.
+  ALU-009    3           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta equivaoca al decir que ATP y NAD+ son 'lo mismo'. No se diferencian ni se explica su papel específico en el metabolismo. No hay procedimiento ni justificación. La afirmación de que son 'dos nombres para la misma molécula' es falsa y no muestra conocimiento funcional.
+  ALU-009    4           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta presenta errores estructurales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni explicación de cómo la estructura determina la función. La información es errónea y no respalda la justificación científica.
+  ALU-009    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación científica. La afirmación es simplista y errónea.
+  ALU-010    1           4/4             3/3         3/3             10/10
+  ALU-010    2           4/4             3/3         3/3             10/10
+  ALU-010    3           4/4             3/3         3/3             10/10
+  ALU-010    4           4/4             3/3         3/3             10/10
+  ALU-010    5           4/4             3/3         3/3             10/10
+  ALU-011    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+  ALU-011    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó el sitio activo como lugar donde el sustrato reacciona, acertando su función general, pero no explicó mecanismos como la reducción de energía de activación ni la preservación de la enzima mediante el mecanismo de sustrato. La justificación era insuficiente.
+  ALU-011    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones clave: ATP como fuente de energía y NAD+ como coenzima en reacciones redox. Falta detalle en el mecanismo de acción y justificación de su papel en procesos energéticos.
+  ALU-011    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Dio diferencias generales entre ADN y ARN (función y copia), pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (T vs U), y número de cadenas. No se vincularon claramente estas diferencias con sus funciones respectivas.
+  ALU-011    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Aportó que los buffers mantienen el pH, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo actúan como sistemas de equilibrio ácido-base, ni su importancia en la estabilidad de moléculas biológicas.
+  ALU-012    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas.
+  ALU-012    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona un 'sitio activo' que se 'destruye' al chocar con el sustrato, lo cual es incorrecto. No explica el mecanismo de acción de la enzima ni el papel del sitio activo en la catalización. No hay razonamiento ni justificación científica. La afirmación de liberar energía es errónea y no refleja la función real del sitio activo.
+  ALU-012    3           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta confunde ATP y NAD+ como moléculas idénticas. No explica diferencias estructurales ni funciones específicas. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra conocimiento del papel de cada molécula en el metabolismo celular.
+  ALU-012    4           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta presenta errores estructurales fundamentales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni justificación de cómo la estructura determina la función. La afirmación de que el ARN 'salga del núcleo' es inexacta y no explica el papel de cada nucleótido.
+  ALU-012    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización de enzimas. No hay razonamiento ni justificación científica. La afirmación de que el pH debe ser 'exacto' es simplista y errónea.
+  ALU-013    1           4/4             3/3         3/3             10/10
+  ALU-013    2           4/4             3/3         3/3             10/10
+  ALU-013    3           4/4             3/3         3/3             10/10
+  ALU-013    4           4/4             3/3         3/3             10/10
+  ALU-013    5           4/4             3/3         3/3             10/10
+  ALU-014    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica.
+  ALU-014    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el mantenimiento de la enzima después de la reacción. La justificación era insuficiente.
+  ALU-014    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía.
+  ALU-014    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Señaló diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. La justificación no vinculó estructura con función.
+  ALU-014    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Explicó la importancia de los buffers para mantener el pH en enzimas, pero no describió el mecanismo de captura de protones ni cómo los buffers equilibran [H⁺] y [OH⁻]. La explicación era superficial y no demostraba comprensión del equilibrio ácido-base.
+  ALU-015    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura. No hay razonamiento científico ni justificación de por qué uno es más estable o funcional que el otro. La afirmación de que la proteína queda rígida es errónea y no se fundamenta en procesos biológicos reales.
+  ALU-015    2           0/4             0/3         0/3             0/10
+      Retroalimentación: Se describe el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es falso. No se explica el mecanismo de catalización ni el papel de la unión en la actividad enzimática. Falta cualquier razonamiento científico o justificación sobre la función del sitio activo.
+  ALU-015    3           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que ATP y NAD+ son la misma molécula, lo cual es incorrecto. No se describen sus funciones específicas ni su papel en reacciones energéticas. No hay procedimiento ni justificación científica sobre sus roles en el metabolismo.
+  ALU-015    4           0/4             0/3         0/3             0/10
+      Retroalimentación: Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay referencia a la estructura, función o relación con el proceso de transcripción o traducción.
+  ALU-015    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se dice que los buffers mantienen el pH exacto en 7.0, lo cual es exagerado y no científico. No se explica cómo actúan ni su papel en mantener el equilibrio pH en células. No hay razonamiento sobre el equilibrio ácido-base ni el mecanismo de amortiguación.
+  ALU-016    1           4/4             3/3         3/3             10/10
+  ALU-016    2           4/4             3/3         3/3             10/10
+  ALU-016    3           4/4             3/3         3/3             10/10
+  ALU-016    4           4/4             3/3         3/3             10/10
+  ALU-016    5           4/4             3/3         3/3             10/10
+  ALU-017    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace.
+  ALU-017    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático.
+  ALU-017    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Señaló funciones generales de ATP y NAD+, pero no diferenció su rol en reacciones energéticas (ATP como fuente de energía) vs. transferencia de grupos (NAD+ como coenzima). Faltó detalle en el contexto metabólico específico.
+  ALU-017    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Identificó diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi- vs. ribosa), número de cadenas y bases. No se justificó cómo estas diferencias determinan sus funciones respectivas.
+  ALU-017    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Dio una función general de los buffers en el pH biológico, pero no explicó el mecanismo de captura o liberación de protones. La justificación era superficial y no se conectó con el equilibrio ácido-base en sistemas biológicos.
+  ALU-018    1           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero confunde su función en proteínas: los covalentes unen aminoácidos, mientras que los no covalentes no tienen esa función. No se explica el razonamiento ni se justifica el papel de cada enlace en la estructura de proteínas. Falta claridad en el procedimiento y en la relación con la rigidez de la proteína.
+  ALU-018    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La respuesta no define el sitio activo de una enzima ni explica su función en la catalización. Afirma que es la zona que se 'destruye' al unirse al sustrato, lo cual es erróneo. No hay razonamiento ni justificación científica. El enunciado es inexacto y no refleja el mecanismo de unión específica y reversible.
+  ALU-018    3           0/4             0/3         0/3             0/10
+      Retroalimentación: Se afirma que ATP y NAD+ son la misma molécula, lo cual es falso. No se describen sus roles distintos en el metabolismo. No hay procedimiento ni justificación. La respuesta es errónea y no muestra conocimiento de sus funciones específicas en reacciones energéticas.
+  ALU-018    4           0/4             0/3         0/3             0/10
+      Retroalimentación: Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay comparación clara ni justificación de cómo la estructura determina la función. La respuesta es errónea y no cumple el contexto biológico.
+  ALU-018    5           0/4             0/3         0/3             0/10
+      Retroalimentación: Se dice que los buffers mantienen el pH en 7.0 exacto, lo cual es impreciso (el pH sanguíneo varía ligeramente). No se explica el mecanismo de acción de los buffers ni su importancia en mantener el equilibrio iónico. La justificación es nula y la afirmación es exagerada.
+  ALU-019    1           4/4             3/3         3/3             10/10
+  ALU-019    2           4/4             3/3         3/3             10/10
+  ALU-019    3           4/4             3/3         3/3             10/10
+  ALU-019    4           4/4             3/3         3/3             10/10
+  ALU-019    5           4/4             3/3         3/3             10/10
+  ALU-020    1           0/4             0/3         0/3             0/10
+      Retroalimentación: El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica.
+  ALU-020    2           1/4             1/3         0/3             2/10
+      Retroalimentación: Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el papel de la afinidad enzima-sustrato. La justificación era insuficiente.
+  ALU-020    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía.
+  ALU-020    4           2/4             2/3         1/3             5/10
+      Retroalimentación: Dio una diferencia funcional entre ADN y ARN, pero no mencionó diferencias clave como ribosa vs desoxirribosa, bases (U vs T) ni número de cadenas. La explicación era genérica y no vinculada a su función biológica.
+  ALU-020    5           1/4             2/3         1/3             4/10
+      Retroalimentación: Sabía que los buffers estabilizan el pH, pero no describió cómo capturan o liberan protones mediante pares ácido-base. La justificación era superficial y no mostraba el equilibrio químico involucrado.
+
+Promedio del grupo: 4.55/10
+Promedio por criterio:
+  Justificación: 42.0% (100 respuestas)
+  Procedimiento: 45.5% (100 respuestas)
+  Resultado: 49.0% (100 respuestas)
+Criterios que conviene reforzar: Justificación, Procedimiento, Resultado
+
+Registro local: Calificación registrada en la base de datos local (solo se añaden filas).
+
+Tiempo de ejecución del agente (sin espera humana): 1571.43 s
+Tiempo total de la corrida (incluye espera humana): 1571.43 s
+Evaluador (modelo): 376.55 s
+Planificador (modelo): 63.09 s
+Retroalimentación (modelo): 1130.89 s
+Memoria máxima del proceso: 8406.1 MB
+Auditoría: /Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/data/runtime/auditoria/events.jsonl
+  Verificación: correcta · 223 eventos verificados
+  Tiempo total de la corrida: 1571.43 s
+exit=0

@@ -1,0 +1,6 @@
+nombre: detectar_patrones
+version: 1
+nivel: 1
+aprobacion_humana: false
+descripcion: Calcula promedios por criterio y detecta los más débiles.
+instrucciones: SKILL.md

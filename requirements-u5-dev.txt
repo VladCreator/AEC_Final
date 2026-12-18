@@ -1,0 +1,5 @@
+# Herramental de conversión y benchmark. No se instala en la carpeta limpia del usuario.
+-r requirements.txt
+optimum-intel==2.4.0
+transformers==5.15.1
+huggingface_hub==1.33.0

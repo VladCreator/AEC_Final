@@ -1,0 +1,71 @@
+{
+  "fecha_utc": "2026-12-16T06:22:44.836424+00:00",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "macos": "26.6.2",
+  "python": "3.12.16",
+  "cpu_modelo": "Apple M4",
+  "cpu_total": "10",
+  "cpu_niveles": {
+    "nivel_0_cpus": "4",
+    "nivel_0_nombre": "Performance",
+    "nivel_1_cpus": "6",
+    "nivel_1_nombre": "Efficiency"
+  },
+  "gpu": {
+    "SPDisplaysDataType": [
+      {
+        "_name": "Apple M4",
+        "spdisplays_mtlgpufamilysupport": "spdisplays_metal4",
+        "spdisplays_ndrvs": [
+          {
+            "_name": "LG HDR 4K",
+            "_spdisplays_display-product-id": "7706",
+            "_spdisplays_display-vendor-id": "1e6d",
+            "_spdisplays_display-week": "8",
+            "_spdisplays_display-year": "2021",
+            "_spdisplays_displayID": "3",
+            "_spdisplays_pixels": "5120 x 2880",
+            "_spdisplays_resolution": "2560 x 1440 @ 60.00Hz",
+            "spdisplays_main": "spdisplays_yes",
+            "spdisplays_mirror": "spdisplays_off",
+            "spdisplays_online": "spdisplays_yes",
+            "spdisplays_pixelresolution": "spdisplays_5k-uhgplus",
+            "spdisplays_resolution": "2560 x 1440 @ 60.00Hz",
+            "spdisplays_rotation": "spdisplays_supported"
+          }
+        ],
+        "spdisplays_vendor": "sppci_vendor_Apple",
+        "sppci_bus": "spdisplays_builtin",
+        "sppci_cores": "10",
+        "sppci_device_type": "spdisplays_gpu",
+        "sppci_model": "Apple M4"
+      }
+    ]
+  },
+  "neural_engine": "1 cluster(s) ANE detectado(s) en ioreg",
+  "ram_gib": 16.0,
+  "disco_libre_gb": 87.03,
+  "hardware": {
+    "SPHardwareDataType": [
+      {
+        "_name": "hardware_overview",
+        "boot_rom_version": "18000.161.10",
+        "chip_type": "Apple M4",
+        "machine_model": "Mac16,10",
+        "machine_name": "Mac mini",
+        "model_number": "MU9D3LL/A",
+        "number_processors": "proc 10:4:6:0",
+        "os_loader_version": "18000.161.10",
+        "physical_memory": "16 GB"
+      }
+    ]
+  },
+  "openvino_version": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+  "openvino_genai_version": "2026.5.1.0",
+  "openvino_dispositivos": [
+    "CPU"
+  ],
+  "openvino_nombres": {
+    "CPU": "Apple M4"
+  }
+}

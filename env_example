@@ -1,0 +1,24 @@
+# AEC Local U5 · copia a `.env` o exporta estas variables.
+# Este proyecto NO usa llaves de API, credenciales de Google, Resend ni MCP.
+# `.env` está en .gitignore y no debe publicarse.
+
+# Bloquea la telemetría de OpenVINO y evita que el runtime intente salir a red.
+OPENVINO_TELEMETRY_OPTOUT=1
+HF_HUB_OFFLINE=1
+HF_HUB_DISABLE_TELEMETRY=1
+
+# Ruta al modelo local (por defecto, la que fija config/policy.yaml).
+# AEC_MODELO_RUTA=models/qwen3-4b-instruct-2507-int4-ov
+AEC_MODELO_RUTA=
+
+# Ajustes dentro de los rangos permitidos por la política.
+AEC_MAX_NEW_TOKENS=512
+AEC_HILOS=0
+AEC_LIMITE_PASOS=12
+
+# 0 = guardia de salida activa (recomendado y valor de la entrega).
+# 1 = solo para desarrollo explícito; nunca en la demo.
+AEC_PERMITIR_RED=0
+
+# Opcional: puerto del panel de auditoría (siempre escucha en 127.0.0.1).
+# AEC_PANEL_PUERTO=8765

@@ -1,0 +1,6 @@
+nombre: notificar_docente
+version: 1
+nivel: 3
+aprobacion_humana: true
+descripcion: Escribe un aviso en el outbox local solo con aprobación humana.
+instrucciones: SKILL.md

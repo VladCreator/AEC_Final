@@ -1,0 +1,252 @@
+{
+  "ok": true,
+  "run_id": "feedback-bajo-7",
+  "validacion_lista": "OK 3/20",
+  "acciones": [
+    "detectar_patrones",
+    "registrar_calificacion"
+  ],
+  "calculo": {
+    "evaluaciones": [
+      {
+        "id": "ALU-001-E1",
+        "id_alumno": "ALU-001",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E2",
+        "id_alumno": "ALU-001",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E3",
+        "id_alumno": "ALU-001",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E4",
+        "id_alumno": "ALU-001",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E5",
+        "id_alumno": "ALU-001",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E1",
+        "id_alumno": "ALU-002",
+        "ejercicio": 1,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "En la respuesta, el estudiante identificó que los enlaces covalentes son fuertes y los no covalentes débiles, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la cadena polipeptídica o en la estabilidad terciaria. Faltó justificación científica sobre su función en la conformación tridimensional."
+      },
+      {
+        "id": "ALU-002-E2",
+        "id_alumno": "ALU-002",
+        "ejercicio": 2,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Señaló que el sitio activo es donde entra el sustrato y acelera la reacción, pero no explicó mecanismos como la inducción del estado de transición o la especificidad enzimática. La explicación es vaga y no sustenta el razonamiento científico."
+      },
+      {
+        "id": "ALU-002-E3",
+        "id_alumno": "ALU-002",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Aunque mencionó que ATP y NAD+ guardan energía, no diferenció sus funciones: ATP en transferencia de energía y NAD+ en reacciones redox. Faltó claridad en sus roles metabólicos específicos."
+      },
+      {
+        "id": "ALU-002-E4",
+        "id_alumno": "ALU-002",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó que ADN y ARN tienen funciones distintas, pero confundió bases (uracilo en ARN, no en ADN) y estructura (doble cadena en ARN). No se relacionó correctamente la estructura con la función."
+      },
+      {
+        "id": "ALU-002-E5",
+        "id_alumno": "ALU-002",
+        "ejercicio": 5,
+        "procedimiento": 3,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Dio un uso funcional de los buffers, pero no explicó el mecanismo de equilibrio de protones ni cómo actúan en sistemas biológicos. La justificación es insuficiente."
+      },
+      {
+        "id": "ALU-003-E1",
+        "id_alumno": "ALU-003",
+        "ejercicio": 1,
+        "procedimiento": 2,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "La afirmación de que los covalentes unen aminoácidos es parcialmente correcta, pero no se relacionó con la estructura de proteínas ni se explicó el papel de enlaces no covalentes en la estabilidad. Falta razonamiento científico."
+      },
+      {
+        "id": "ALU-003-E2",
+        "id_alumno": "ALU-003",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La afirmación de que el sitio activo se 'destruye' es errónea; no hay base en la bioquímica. No se explica el mecanismo de catalización ni la especificidad. Respuesta incorrecta."
+      },
+      {
+        "id": "ALU-003-E3",
+        "id_alumno": "ALU-003",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Confundió ATP y NAD+ como moléculas idénticas. No se diferencian en función metabólica ni en reacciones redox. Falta conocimiento fundamental."
+      },
+      {
+        "id": "ALU-003-E4",
+        "id_alumno": "ALU-003",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Error estructural: ARN no tiene uracilo, ni doble cadena. ADN tiene timina, no uracilo. La información es errónea y no respalda la función."
+      },
+      {
+        "id": "ALU-003-E5",
+        "id_alumno": "ALU-003",
+        "ejercicio": 5,
+        "procedimiento": 3,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó que los buffers mantienen pH 7.0 exacto, lo cual es inexacto (el pH sanguíneo varía ligeramente). No explica el equilibrio de protones ni el mecanismo de acción. La justificación es superficial."
+      }
+    ],
+    "promedio_grupal": 5.2,
+    "total_evaluaciones": 15
+  },
+  "analitica": {
+    "promedio_grupal": 5.2,
+    "top_3_debiles": [
+      "resultado",
+      "justificacion",
+      "procedimiento"
+    ],
+    "por_criterio": [
+      {
+        "criterio": "resultado",
+        "promedio_pct": 46.7,
+        "n": 15
+      },
+      {
+        "criterio": "justificacion",
+        "promedio_pct": 46.7,
+        "n": 15
+      },
+      {
+        "criterio": "procedimiento",
+        "promedio_pct": 60.0,
+        "n": 15
+      }
+    ],
+    "total_evaluaciones": 15
+  },
+  "registro": {
+    "registrado": false,
+    "duplicado": true,
+    "destino": "sin_cambios"
+  },
+  "aviso": null,
+  "latencia_total_s": 277.87,
+  "meta_modelo": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/tmp/aec-models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 25.44,
+    "generacion_s": 157.55,
+    "salida_cruda": "{\"filas\": [[1, 4, 3, 3], [2, 4, 3, 3], [3, 4, 3, 3], [4, 4, \n3, 3], [5, 4, 3, 3], [6, 2, 1, 1], [7, 2, 1, 1], [8, 2, 1, 1], [9, 2, 1, 1], [10, 3, 1, 1], [11, 2, 0, 0], [12, 0, 0, 0], [13, 0, 0, 0], [14, 0, 0, 0], [15, 3, 1, 1]]}",
+    "intento": 1
+  },
+  "meta_plan": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/tmp/aec-models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 25.44,
+    "generacion_s": 6.06,
+    "salida_cruda": "{\n  \"acciones\": [\n    \"detectar_patrones\",\n    \"registrar_calificacion\"\n  ]\n}",
+    "intento": 1
+  },
+  "meta_retro": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/tmp/aec-models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 25.44,
+    "generacion_s": 114.02,
+    "salida_cruda": "{\"comentarios\": [\"En la respuesta, el estudiante identificó que los enlaces covalentes son fuertes y los no covalentes débiles, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la cadena polipeptídica o en la estabilidad terciaria. Faltó justificación científica sobre su función en la conformación tridimensional.\", \"Señaló que el sitio activo es donde entra el sustrato y acelera la reacción, pero no explicó mecanismos como la inducción del estado de transición o la especificidad enzimática. La explicación es vaga y no sustenta el razonamiento científico.\", \"Aunque mencionó que ATP y NAD+ guardan energía, no diferenció sus funciones: ATP en transferencia de energía y NAD+ en reacciones redox. Faltó claridad en sus roles metabólicos específicos.\", \"Identificó que ADN y ARN tienen funciones distintas, pero confundió bases (uracilo en ARN, no en ADN) y estructura (doble cadena en ARN). No se relacionó correctamente la estructura con la función.\", \"Dio un uso funcional de los buffers, pero no explicó el mecanismo de equilibrio de protones ni cómo actúan en sistemas biológicos. La justificación es insuficiente.\", \"La afirmación de que los covalentes unen aminoácidos es parcialmente correcta, pero no se relacionó con la estructura de proteínas ni se explicó el papel de enlaces no covalentes en la estabilidad. Falta razonamiento científico.\", \"La afirmación de que el sitio activo se 'destruye' es errónea; no hay base en la bioquímica. No se explica el mecanismo de catalización ni la especificidad. Respuesta incorrecta.\", \"Confundió ATP y NAD+ como moléculas idénticas. No se diferencian en función metabólica ni en reacciones redox. Falta conocimiento fundamental.\", \"Error estructural: ARN no tiene uracilo, ni doble cadena. ADN tiene timina, no uracilo. La información es errónea y no respalda la función.\", \"Mencionó que los buffers mantienen pH 7.0 exacto, lo cual es inexacto (el pH sanguíneo varía ligeramente). No explica el equilibrio de protones ni el mecanismo de acción. La justificación es superficial.\"]}"
+  },
+  "latencia_sin_aprobacion_s": 277.87,
+  "tiempo_aprobacion_s": 0.0,
+  "carga_modelo_s": 25.69,
+  "rss_pico_mb": 9061.7,
+  "auditoria": "/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/data/runtime/auditoria/events.jsonl",
+  "tiempo_total_s": 277.87
+}

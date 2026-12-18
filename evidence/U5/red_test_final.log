@@ -1,0 +1,5 @@
+AEC Local · prueba de red · run_id=final-red-test
+guardia activa: True
+  DNS example.com: bloqueado (PermissionError)
+  TCP 1.1.1.1:443: bloqueado (PermissionError)
+auditoría: OK · 31 eventos verificados

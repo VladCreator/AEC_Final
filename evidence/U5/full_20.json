@@ -1,0 +1,1353 @@
+{
+  "ok": true,
+  "run_id": "full-20-2026-12-19",
+  "validacion_lista": "OK 20/20 · aprobados 20/20",
+  "acciones": [
+    "detectar_patrones",
+    "registrar_calificacion"
+  ],
+  "calculo": {
+    "evaluaciones": [
+      {
+        "id": "ALU-001-E1",
+        "id_alumno": "ALU-001",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E2",
+        "id_alumno": "ALU-001",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E3",
+        "id_alumno": "ALU-001",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E4",
+        "id_alumno": "ALU-001",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E5",
+        "id_alumno": "ALU-001",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E1",
+        "id_alumno": "ALU-002",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace."
+      },
+      {
+        "id": "ALU-002-E2",
+        "id_alumno": "ALU-002",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático."
+      },
+      {
+        "id": "ALU-002-E3",
+        "id_alumno": "ALU-002",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó roles generales de ATP y NAD+, pero no diferenció sus funciones específicas: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle estructural y mecanismo de acción en el metabolismo."
+      },
+      {
+        "id": "ALU-002-E4",
+        "id_alumno": "ALU-002",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias clave: ribosa vs desoxiribosa, una cadena vs dos, y bases específicas. No se justificó cómo estas diferencias determinan sus funciones respectivas."
+      },
+      {
+        "id": "ALU-002-E5",
+        "id_alumno": "ALU-002",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Sugirió que los buffers mantienen el pH para enzimas, pero no explicó el mecanismo de captura o liberación de protones. La justificación es superficial y no se describió el equilibrio ácido-base en sistemas biológicos."
+      },
+      {
+        "id": "ALU-003-E1",
+        "id_alumno": "ALU-003",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura o función. No hay razonamiento científico ni justificación de por qué se distinguen. La afirmación de que la proteína queda rígida es incorrecta y no está respaldada por evidencia. Falta completamente el procedimiento y la justificación necesaria."
+      },
+      {
+        "id": "ALU-003-E2",
+        "id_alumno": "ALU-003",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta no define el sitio activo ni explica su función en la catalización. Se dice que es la zona que se 'destruye' al unirse al sustrato, lo cual es falso; no hay razonamiento ni explicación de cómo se activa la enzima. No hay procedimiento ni justificación científica. La afirmación es errónea y no cumple con el contenido requerido."
+      },
+      {
+        "id": "ALU-003-E3",
+        "id_alumno": "ALU-003",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se confunden ATP y NAD+ como moléculas idénticas. No se describen sus roles específicos en el metabolismo. No hay razonamiento ni explicación de cómo cada uno contribuye a procesos energéticos. La respuesta es errónea y carece de procedimiento, resultado y justificación científica."
+      },
+      {
+        "id": "ALU-003-E4",
+        "id_alumno": "ALU-003",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se dan errores estructurales: el ARN no tiene timina, el ADN no tiene uracilo, y el ARN no es doble cadena en la mayoría de los casos. La afirmación de que el ARN 'salga del núcleo' es inexacta. No hay base científica ni justificación. La respuesta es errónea y no muestra razonamiento ni precisión estructural."
+      },
+      {
+        "id": "ALU-003-E5",
+        "id_alumno": "ALU-003",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica cómo actúan ni su función en la estabilidad de enzimas. La afirmación de que evitan la desnaturalización es parcial y no está justificada. Falta procedimiento, justificación y precisión científica."
+      },
+      {
+        "id": "ALU-004-E1",
+        "id_alumno": "ALU-004",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-004-E2",
+        "id_alumno": "ALU-004",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-004-E3",
+        "id_alumno": "ALU-004",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-004-E4",
+        "id_alumno": "ALU-004",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-004-E5",
+        "id_alumno": "ALU-004",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-005-E1",
+        "id_alumno": "ALU-005",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace."
+      },
+      {
+        "id": "ALU-005-E2",
+        "id_alumno": "ALU-005",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó el sitio activo como lugar donde el sustrato reacciona, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. La justificación era superficial y no se vinculó con el mecanismo de catalización."
+      },
+      {
+        "id": "ALU-005-E3",
+        "id_alumno": "ALU-005",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Señaló que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o electrones."
+      },
+      {
+        "id": "ALU-005-E4",
+        "id_alumno": "ALU-005",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Identificó diferencias en función (ADN como almacenamiento, ARN como mensajero), pero no mencionó diferencias estructurales clave: ribosa vs desoxirribosa, una cadena vs dos, y bases nitrogenadas. La justificación no conectó estructura con función biológica."
+      },
+      {
+        "id": "ALU-005-E5",
+        "id_alumno": "ALU-005",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Aportó que los buffers estabilizan el pH para enzimas, pero no explicó el mecanismo de captura de protones ni cómo equilibran [H⁺] y [OH⁻]. La justificación era vaga y no se fundamentó en equilibrio ácido-base."
+      },
+      {
+        "id": "ALU-006-E1",
+        "id_alumno": "ALU-006",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas."
+      },
+      {
+        "id": "ALU-006-E2",
+        "id_alumno": "ALU-006",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es incorrecto. No explica la función catalítica ni el mecanismo de acción. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea; el sitio activo no se destruye. Falta el procedimiento y la explicación de la función catalítica."
+      },
+      {
+        "id": "ALU-006-E3",
+        "id_alumno": "ALU-006",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta confunde ATP y NAD+ como moléculas idénticas. No se explica el papel específico de cada uno en el metabolismo. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra comprensión de sus roles distintos en reacciones oxidativas y de síntesis."
+      },
+      {
+        "id": "ALU-006-E4",
+        "id_alumno": "ALU-006",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta presenta errores estructurales: el ARN no tiene uracilo, el ADN no es una sola cadena, y el ARN no tiene doble cadena. Afirma funciones incorrectas (salir del núcleo). No hay razonamiento ni justificación de cómo la estructura determina la función. La información es errónea y no explica la relación entre estructura y función biológica."
+      },
+      {
+        "id": "ALU-006-E5",
+        "id_alumno": "ALU-006",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que los buffers mantienen el pH en 7.0 exacto, lo cual es exagerado y no científico. No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación. La afirmación de que el pH es 'siempre 7.0' es falsa; el rango fisiológico es 7.35-7.45. Falta el procedimiento y el contexto biológico."
+      },
+      {
+        "id": "ALU-007-E1",
+        "id_alumno": "ALU-007",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-007-E2",
+        "id_alumno": "ALU-007",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-007-E3",
+        "id_alumno": "ALU-007",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-007-E4",
+        "id_alumno": "ALU-007",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-007-E5",
+        "id_alumno": "ALU-007",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-008-E1",
+        "id_alumno": "ALU-008",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace."
+      },
+      {
+        "id": "ALU-008-E2",
+        "id_alumno": "ALU-008",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó que el sitio activo acelera la reacción, pero no describió mecanismos como la reducción de energía de activación ni el papel de la afinidad enzima-sustrato. La explicación era descriptiva, no funcional ni mecanística. Faltó justificación sobre cómo se conserva la enzima durante la reacción."
+      },
+      {
+        "id": "ALU-008-E3",
+        "id_alumno": "ALU-008",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. No se explica el mecanismo de transferencia de grupos o cómo cada uno contribuye a reacciones específicas. La justificación era vaga y no científica."
+      },
+      {
+        "id": "ALU-008-E4",
+        "id_alumno": "ALU-008",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Dio una diferencia funcional entre ADN y ARN, pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. No se relacionó claramente la estructura con la función de almacenamiento o traducción."
+      },
+      {
+        "id": "ALU-008-E5",
+        "id_alumno": "ALU-008",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Señaló la importancia de los buffers para el pH enzimático, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo los buffers equilibran [H⁺] y [OH⁻] mediante equilibrios ácido-base. La justificación era superficial y no científica."
+      },
+      {
+        "id": "ALU-009-E1",
+        "id_alumno": "ALU-009",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos tipos de enlaces en proteínas. Falta completamente el procedimiento, la justificación y el enfoque científico necesario."
+      },
+      {
+        "id": "ALU-009-E2",
+        "id_alumno": "ALU-009",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona un 'sitio activo' que 'se destruye' al chocar con el sustrato, lo cual es incorrecto. No explica la función del sitio activo ni el mecanismo de catalización. No hay razonamiento ni justificación científica. La afirmación de que libera energía es errónea y no refleja el proceso de catalisis."
+      },
+      {
+        "id": "ALU-009-E3",
+        "id_alumno": "ALU-009",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta equivaoca al decir que ATP y NAD+ son 'lo mismo'. No se diferencian ni se explica su papel específico en el metabolismo. No hay procedimiento ni justificación. La afirmación de que son 'dos nombres para la misma molécula' es falsa y no muestra conocimiento funcional."
+      },
+      {
+        "id": "ALU-009-E4",
+        "id_alumno": "ALU-009",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta presenta errores estructurales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni explicación de cómo la estructura determina la función. La información es errónea y no respalda la justificación científica."
+      },
+      {
+        "id": "ALU-009-E5",
+        "id_alumno": "ALU-009",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización. No hay razonamiento ni justificación científica. La afirmación es simplista y errónea."
+      },
+      {
+        "id": "ALU-010-E1",
+        "id_alumno": "ALU-010",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-010-E2",
+        "id_alumno": "ALU-010",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-010-E3",
+        "id_alumno": "ALU-010",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-010-E4",
+        "id_alumno": "ALU-010",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-010-E5",
+        "id_alumno": "ALU-010",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-011-E1",
+        "id_alumno": "ALU-011",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace."
+      },
+      {
+        "id": "ALU-011-E2",
+        "id_alumno": "ALU-011",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó el sitio activo como lugar donde el sustrato reacciona, acertando su función general, pero no explicó mecanismos como la reducción de energía de activación ni la preservación de la enzima mediante el mecanismo de sustrato. La justificación era insuficiente."
+      },
+      {
+        "id": "ALU-011-E3",
+        "id_alumno": "ALU-011",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones clave: ATP como fuente de energía y NAD+ como coenzima en reacciones redox. Falta detalle en el mecanismo de acción y justificación de su papel en procesos energéticos."
+      },
+      {
+        "id": "ALU-011-E4",
+        "id_alumno": "ALU-011",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Dio diferencias generales entre ADN y ARN (función y copia), pero omitió diferencias estructurales clave: azúcar (desoxi- vs ribosa), bases (T vs U), y número de cadenas. No se vincularon claramente estas diferencias con sus funciones respectivas."
+      },
+      {
+        "id": "ALU-011-E5",
+        "id_alumno": "ALU-011",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Aportó que los buffers mantienen el pH, pero no explicó el mecanismo de captura o liberación de protones. No se describió cómo actúan como sistemas de equilibrio ácido-base, ni su importancia en la estabilidad de moléculas biológicas."
+      },
+      {
+        "id": "ALU-012-E1",
+        "id_alumno": "ALU-012",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta confunde enlaces covalentes y no covalentes en contextos erróneos: afirma que los covalentes unen aminoácidos (correcto) pero luego dice que los no covalentes forman la membrana celular, lo cual es falso. No hay razonamiento científico ni explicación de la diferencia funcional entre ambos en proteínas. Falta completamente el procedimiento, la justificación y el enlace con la función de las proteínas."
+      },
+      {
+        "id": "ALU-012-E2",
+        "id_alumno": "ALU-012",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona un 'sitio activo' que se 'destruye' al chocar con el sustrato, lo cual es incorrecto. No explica el mecanismo de acción de la enzima ni el papel del sitio activo en la catalización. No hay razonamiento ni justificación científica. La afirmación de liberar energía es errónea y no refleja la función real del sitio activo."
+      },
+      {
+        "id": "ALU-012-E3",
+        "id_alumno": "ALU-012",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta confunde ATP y NAD+ como moléculas idénticas. No explica diferencias estructurales ni funciones específicas. No hay razonamiento ni justificación científica. El enunciado de que son 'lo mismo' es erróneo y no muestra conocimiento del papel de cada molécula en el metabolismo celular."
+      },
+      {
+        "id": "ALU-012-E4",
+        "id_alumno": "ALU-012",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta presenta errores estructurales fundamentales: el ADN no tiene uracilo, el ARN no tiene doble cadena, y la función de cada molécula no se relaciona con su estructura. No hay razonamiento ni justificación de cómo la estructura determina la función. La afirmación de que el ARN 'salga del núcleo' es inexacta y no explica el papel de cada nucleótido."
+      },
+      {
+        "id": "ALU-012-E5",
+        "id_alumno": "ALU-012",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que los buffers mantienen el pH 'exactamente 7.0', lo cual es impreciso (el pH sanguíneo es ~7.4). No se explica el mecanismo de acción de los buffers ni su papel en prevenir desnaturalización de enzimas. No hay razonamiento ni justificación científica. La afirmación de que el pH debe ser 'exacto' es simplista y errónea."
+      },
+      {
+        "id": "ALU-013-E1",
+        "id_alumno": "ALU-013",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-013-E2",
+        "id_alumno": "ALU-013",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-013-E3",
+        "id_alumno": "ALU-013",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-013-E4",
+        "id_alumno": "ALU-013",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-013-E5",
+        "id_alumno": "ALU-013",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-014-E1",
+        "id_alumno": "ALU-014",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica."
+      },
+      {
+        "id": "ALU-014-E2",
+        "id_alumno": "ALU-014",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el mantenimiento de la enzima después de la reacción. La justificación era insuficiente."
+      },
+      {
+        "id": "ALU-014-E3",
+        "id_alumno": "ALU-014",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus roles: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía."
+      },
+      {
+        "id": "ALU-014-E4",
+        "id_alumno": "ALU-014",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Señaló diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi vs ribosa), bases (por ejemplo, timina vs uracilo) y número de cadenas. La justificación no vinculó estructura con función."
+      },
+      {
+        "id": "ALU-014-E5",
+        "id_alumno": "ALU-014",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Explicó la importancia de los buffers para mantener el pH en enzimas, pero no describió el mecanismo de captura de protones ni cómo los buffers equilibran [H⁺] y [OH⁻]. La explicación era superficial y no demostraba comprensión del equilibrio ácido-base."
+      },
+      {
+        "id": "ALU-015-E1",
+        "id_alumno": "ALU-015",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero no explica cómo estos enlaces funcionan en las proteínas ni su papel en la estructura. No hay razonamiento científico ni justificación de por qué uno es más estable o funcional que el otro. La afirmación de que la proteína queda rígida es errónea y no se fundamenta en procesos biológicos reales."
+      },
+      {
+        "id": "ALU-015-E2",
+        "id_alumno": "ALU-015",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se describe el sitio activo como una zona que se 'destruye' al unirse al sustrato, lo cual es falso. No se explica el mecanismo de catalización ni el papel de la unión en la actividad enzimática. Falta cualquier razonamiento científico o justificación sobre la función del sitio activo."
+      },
+      {
+        "id": "ALU-015-E3",
+        "id_alumno": "ALU-015",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que ATP y NAD+ son la misma molécula, lo cual es incorrecto. No se describen sus funciones específicas ni su papel en reacciones energéticas. No hay procedimiento ni justificación científica sobre sus roles en el metabolismo."
+      },
+      {
+        "id": "ALU-015-E4",
+        "id_alumno": "ALU-015",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay referencia a la estructura, función o relación con el proceso de transcripción o traducción."
+      },
+      {
+        "id": "ALU-015-E5",
+        "id_alumno": "ALU-015",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se dice que los buffers mantienen el pH exacto en 7.0, lo cual es exagerado y no científico. No se explica cómo actúan ni su papel en mantener el equilibrio pH en células. No hay razonamiento sobre el equilibrio ácido-base ni el mecanismo de amortiguación."
+      },
+      {
+        "id": "ALU-016-E1",
+        "id_alumno": "ALU-016",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-016-E2",
+        "id_alumno": "ALU-016",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-016-E3",
+        "id_alumno": "ALU-016",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-016-E4",
+        "id_alumno": "ALU-016",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-016-E5",
+        "id_alumno": "ALU-016",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-017-E1",
+        "id_alumno": "ALU-017",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la estabilidad de la cadena secundaria o terciaria. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la conformación tridimensional. No se justificó el papel funcional de cada tipo de enlace."
+      },
+      {
+        "id": "ALU-017-E2",
+        "id_alumno": "ALU-017",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó que el sitio activo acelera la reacción, pero no explico mecanismos como la reducción de energía de activación ni cómo la enzima se regenera. El razonamiento es vago y no se justifica el mecanismo de acción enzimático."
+      },
+      {
+        "id": "ALU-017-E3",
+        "id_alumno": "ALU-017",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Señaló funciones generales de ATP y NAD+, pero no diferenció su rol en reacciones energéticas (ATP como fuente de energía) vs. transferencia de grupos (NAD+ como coenzima). Faltó detalle en el contexto metabólico específico."
+      },
+      {
+        "id": "ALU-017-E4",
+        "id_alumno": "ALU-017",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Identificó diferencias funcionales entre ADN y ARN, pero no especificó diferencias estructurales clave: azúcar (desoxi- vs. ribosa), número de cadenas y bases. No se justificó cómo estas diferencias determinan sus funciones respectivas."
+      },
+      {
+        "id": "ALU-017-E5",
+        "id_alumno": "ALU-017",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Dio una función general de los buffers en el pH biológico, pero no explicó el mecanismo de captura o liberación de protones. La justificación era superficial y no se conectó con el equilibrio ácido-base en sistemas biológicos."
+      },
+      {
+        "id": "ALU-018-E1",
+        "id_alumno": "ALU-018",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta menciona diferencias entre enlaces covalentes y no covalentes, pero confunde su función en proteínas: los covalentes unen aminoácidos, mientras que los no covalentes no tienen esa función. No se explica el razonamiento ni se justifica el papel de cada enlace en la estructura de proteínas. Falta claridad en el procedimiento y en la relación con la rigidez de la proteína."
+      },
+      {
+        "id": "ALU-018-E2",
+        "id_alumno": "ALU-018",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "La respuesta no define el sitio activo de una enzima ni explica su función en la catalización. Afirma que es la zona que se 'destruye' al unirse al sustrato, lo cual es erróneo. No hay razonamiento ni justificación científica. El enunciado es inexacto y no refleja el mecanismo de unión específica y reversible."
+      },
+      {
+        "id": "ALU-018-E3",
+        "id_alumno": "ALU-018",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se afirma que ATP y NAD+ son la misma molécula, lo cual es falso. No se describen sus roles distintos en el metabolismo. No hay procedimiento ni justificación. La respuesta es errónea y no muestra conocimiento de sus funciones específicas en reacciones energéticas."
+      },
+      {
+        "id": "ALU-018-E4",
+        "id_alumno": "ALU-018",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se confunden estructuras de ADN y ARN: el ARN no tiene doble cadena, y el ADN no tiene uracilo. Se invierten funciones. No hay comparación clara ni justificación de cómo la estructura determina la función. La respuesta es errónea y no cumple el contexto biológico."
+      },
+      {
+        "id": "ALU-018-E5",
+        "id_alumno": "ALU-018",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "Se dice que los buffers mantienen el pH en 7.0 exacto, lo cual es impreciso (el pH sanguíneo varía ligeramente). No se explica el mecanismo de acción de los buffers ni su importancia en mantener el equilibrio iónico. La justificación es nula y la afirmación es exagerada."
+      },
+      {
+        "id": "ALU-019-E1",
+        "id_alumno": "ALU-019",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-019-E2",
+        "id_alumno": "ALU-019",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-019-E3",
+        "id_alumno": "ALU-019",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-019-E4",
+        "id_alumno": "ALU-019",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-019-E5",
+        "id_alumno": "ALU-019",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-020-E1",
+        "id_alumno": "ALU-020",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10,
+        "retroalimentacion": "El estudiante identificó la diferencia de fuerza entre enlaces covalentes y no covalentes, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la estructura terciaria o en la estabilidad. Faltó razonamiento científico sobre cómo estos enlaces contribuyen a la función proteica."
+      },
+      {
+        "id": "ALU-020-E2",
+        "id_alumno": "ALU-020",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10,
+        "retroalimentacion": "Mencionó el sitio activo como lugar donde se une el sustrato y se acelera la reacción, pero no explicó mecanismos como la reducción de energía de activación o el papel de la afinidad enzima-sustrato. La justificación era insuficiente."
+      },
+      {
+        "id": "ALU-020-E3",
+        "id_alumno": "ALU-020",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Identificó que ATP y NAD+ participan en metabolismo, pero no diferenció sus funciones: ATP como fuente de energía y NAD+ como coenzima en oxidaciones. Faltó detalle en el mecanismo de transferencia de grupos o energía."
+      },
+      {
+        "id": "ALU-020-E4",
+        "id_alumno": "ALU-020",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10,
+        "retroalimentacion": "Dio una diferencia funcional entre ADN y ARN, pero no mencionó diferencias clave como ribosa vs desoxirribosa, bases (U vs T) ni número de cadenas. La explicación era genérica y no vinculada a su función biológica."
+      },
+      {
+        "id": "ALU-020-E5",
+        "id_alumno": "ALU-020",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10,
+        "retroalimentacion": "Sabía que los buffers estabilizan el pH, pero no describió cómo capturan o liberan protones mediante pares ácido-base. La justificación era superficial y no mostraba el equilibrio químico involucrado."
+      }
+    ],
+    "promedio_grupal": 4.55,
+    "total_evaluaciones": 100
+  },
+  "analitica": {
+    "promedio_grupal": 4.55,
+    "top_3_debiles": [
+      "justificacion",
+      "procedimiento",
+      "resultado"
+    ],
+    "por_criterio": [
+      {
+        "criterio": "justificacion",
+        "promedio_pct": 42.0,
+        "n": 100
+      },
+      {
+        "criterio": "procedimiento",
+        "promedio_pct": 45.5,
+        "n": 100
+      },
+      {
+        "criterio": "resultado",
+        "promedio_pct": 49.0,
+        "n": 100
+      }
+    ],
+    "total_evaluaciones": 100
+  },
+  "registro": {
+    "registrado": true,
+    "duplicado": false,
+    "destino": "sqlite_local"
+  },
+  "aviso": null,
+  "aprobaciones_alumno": [
+    {
+      "id_alumno": "ALU-001",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-002",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-003",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-004",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-005",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-006",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-007",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-008",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-009",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-010",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-011",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-012",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-013",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-014",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-015",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-016",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-017",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-018",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-019",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-020",
+      "aprobado": true
+    }
+  ],
+  "fallos": [],
+  "meta_modelo": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "structured_output": true,
+    "carga_s": 42.96,
+    "generacion_s": 376.55,
+    "llamadas_evaluador": 20,
+    "retroalimentacion_s": 1130.89,
+    "llamadas_retroalimentacion": 13,
+    "detalle_alumnos": [
+      {
+        "id_alumno": "ALU-001",
+        "generacion_s": 21.81,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-002",
+        "generacion_s": 18.71,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-003",
+        "generacion_s": 15.61,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-004",
+        "generacion_s": 18.41,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-005",
+        "generacion_s": 16.61,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-006",
+        "generacion_s": 16.03,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-007",
+        "generacion_s": 21.3,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-008",
+        "generacion_s": 16.5,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-009",
+        "generacion_s": 22.22,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-010",
+        "generacion_s": 17.31,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-011",
+        "generacion_s": 17.83,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-012",
+        "generacion_s": 20.96,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-013",
+        "generacion_s": 31.38,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-014",
+        "generacion_s": 14.49,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-015",
+        "generacion_s": 16.96,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-016",
+        "generacion_s": 19.73,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-017",
+        "generacion_s": 19.82,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-018",
+        "generacion_s": 14.3,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-019",
+        "generacion_s": 17.69,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-020",
+        "generacion_s": 18.88,
+        "intento": 1,
+        "respuestas": 5
+      }
+    ]
+  },
+  "meta_plan": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/tmp/aec-models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 42.96,
+    "generacion_s": 63.09,
+    "salida_cruda": "{\n  \"acciones\": [\n    \"detectar_patrones\",\n    \"registrar_calificacion\"\n  ]\n}",
+    "intento": 1
+  },
+  "meta_retro": {
+    "generacion_s": 1130.89,
+    "llamadas": 13
+  },
+  "modo": "alumno",
+  "latencia_total_s": 1571.43,
+  "latencia_sin_aprobacion_s": 1571.43,
+  "tiempo_aprobacion_s": 0.0,
+  "carga_modelo_s": 43.48,
+  "rss_pico_mb": 8406.1,
+  "auditoria": "/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/data/runtime/auditoria/events.jsonl",
+  "tiempo_total_s": 1571.43
+}

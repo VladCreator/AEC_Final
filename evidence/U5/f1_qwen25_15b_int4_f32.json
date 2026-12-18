@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-15T22:23:34-0800",
+  "modelo": "models/qwen2.5-1.5b-instruct-int4-ov",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "carga_s": 9.444,
+  "generacion_s": 5.917,
+  "max_new_tokens": 60,
+  "precision_hint": "f32",
+  "rss_pico_mb": 8482.9,
+  "texto": "Una enzima es un compuesto químico especializado que cataliza procesos químicos dentro del cuerpo humano o en otros organismos."
+}

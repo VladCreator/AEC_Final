@@ -1,0 +1,57 @@
+AEC Local · agente evaluador de ciencias
+  Modelo: Qwen/Qwen3-4B-Instruct-2507 · OpenVINO IR INT4
+  Dispositivo: CPU · red externa bloqueada: sí
+  Modo: por grupo · identificador de corrida: menu-review-demo
+Cargando modelo local...
+Modelo cargado en 31.61 s
+
+Identificador de corrida: menu-review-demo
+Validación de la lista oficial: OK 3/20
+Acciones planificadas: Detectar patrones de error; Preparar el registro de la calificación
+
+Calificación preliminar (15 respuestas):
+  Alumno     Ejercicio   Procedimiento   Resultado   Justificación   Total
+  ALU-001    1           4/4             3/3         3/3             10/10
+  ALU-001    2           4/4             3/3         3/3             10/10
+  ALU-001    3           4/4             3/3         3/3             10/10
+  ALU-001    4           4/4             3/3         3/3             10/10
+  ALU-001    5           4/4             3/3         3/3             10/10
+  ALU-002    1           2/4             1/3         1/3             4/10
+      Retroalimentación: En la respuesta, el estudiante identificó que los enlaces covalentes son fuertes y los no covalentes débiles, pero no explicó su papel específico en la estructura de las proteínas, como en la formación de la cadena polipeptídica o en la estabilidad terciaria. Faltó justificación científica sobre su función en la conformación tridimensional.
+  ALU-002    2           2/4             1/3         1/3             4/10
+      Retroalimentación: Señaló que el sitio activo es donde entra el sustrato y acelera la reacción, pero no explicó mecanismos como la inducción del estado de transición o la especificidad enzimática. La explicación es vaga y no sustenta el razonamiento científico.
+  ALU-002    3           2/4             1/3         1/3             4/10
+      Retroalimentación: Aunque mencionó que ATP y NAD+ guardan energía, no diferenció sus funciones: ATP en transferencia de energía y NAD+ en reacciones redox. Faltó claridad en sus roles metabólicos específicos.
+  ALU-002    4           2/4             1/3         1/3             4/10
+      Retroalimentación: Identificó que ADN y ARN tienen funciones distintas, pero confundió bases (uracilo en ARN, no en ADN) y estructura (doble cadena en ARN). No se relacionó correctamente la estructura con la función.
+  ALU-002    5           3/4             1/3         1/3             5/10
+      Retroalimentación: Dio un uso funcional de los buffers, pero no explicó el mecanismo de equilibrio de protones ni cómo actúan en sistemas biológicos. La justificación es insuficiente.
+  ALU-003    1           2/4             0/3         0/3             2/10
+      Retroalimentación: La afirmación de que los covalentes unen aminoácidos es parcialmente correcta, pero no se relacionó con la estructura de proteínas ni se explicó el papel de enlaces no covalentes en la estabilidad. Falta razonamiento científico.
+  ALU-003    2           0/4             0/3         0/3             0/10
+      Retroalimentación: La afirmación de que el sitio activo se 'destruye' es errónea; no hay base en la bioquímica. No se explica el mecanismo de catalización ni la especificidad. Respuesta incorrecta.
+  ALU-003    3           0/4             0/3         0/3             0/10
+      Retroalimentación: Confundió ATP y NAD+ como moléculas idénticas. No se diferencian en función metabólica ni en reacciones redox. Falta conocimiento fundamental.
+  ALU-003    4           0/4             0/3         0/3             0/10
+      Retroalimentación: Error estructural: ARN no tiene uracilo, ni doble cadena. ADN tiene timina, no uracilo. La información es errónea y no respalda la función.
+  ALU-003    5           3/4             1/3         1/3             5/10
+      Retroalimentación: Mencionó que los buffers mantienen pH 7.0 exacto, lo cual es inexacto (el pH sanguíneo varía ligeramente). No explica el equilibrio de protones ni el mecanismo de acción. La justificación es superficial.
+
+Promedio del grupo: 5.2/10
+Promedio por criterio:
+  Resultado: 46.7% (15 respuestas)
+  Justificación: 46.7% (15 respuestas)
+  Procedimiento: 60.0% (15 respuestas)
+Criterios que conviene reforzar: Resultado, Justificación, Procedimiento
+
+Registro local: Calificación registrada en la base de datos local (solo se añaden filas).
+
+Tiempo de ejecución del agente (sin espera humana): 561.41 s
+Tiempo total de la corrida (incluye espera humana): 561.41 s
+Evaluador (modelo): 176.2 s
+Planificador (modelo): 21.52 s
+Retroalimentación (modelo): 363.42 s
+Memoria máxima del proceso: 8231.2 MB
+Auditoría: /Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/data/runtime/auditoria/events.jsonl
+  Verificación: correcta · 135 eventos verificados
+  Tiempo total de la corrida: 561.42 s

@@ -1,0 +1,177 @@
+{
+  "modelo": "models/qwen3-4b-instruct-2507-int4-ov",
+  "precision_hint": "default",
+  "fecha": "2026-12-15T23:26:29-0800",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "casos": 15,
+  "carga_s": 20.14,
+  "generacion_s": 59.62,
+  "rss_pico_mb": 9690.1,
+  "parse_error": "",
+  "structured_output": true,
+  "schema": "filas [indice, procedimiento, resultado, justificacion]",
+  "perf": {
+    "num_input_tokens": 1038,
+    "num_generated_tokens": 193,
+    "ttft_ms": 26626.92,
+    "tpot_ms": 172.26,
+    "throughput_tokens_s": 5.81,
+    "generate_duration_ms": 59707.56,
+    "inference_duration_ms": 59467.54
+  },
+  "salida_valida": true,
+  "metricas": {
+    "n": 15,
+    "faltan": [],
+    "sobran": [],
+    "exactos": 8,
+    "within_1": 9,
+    "categoria_ok": 10,
+    "mae": 1.07,
+    "promedios_por_variante": {
+      "correcta": 10.0,
+      "parcial": 4.2,
+      "incorrecta": 1.4
+    },
+    "orden_correcta_parcial_incorrecta": true,
+    "filas": [
+      {
+        "id": "ALU-001-E1",
+        "variante": "correcta",
+        "esperado": 10,
+        "obtenido": 10,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-001-E2",
+        "variante": "correcta",
+        "esperado": 10,
+        "obtenido": 10,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-001-E3",
+        "variante": "correcta",
+        "esperado": 10,
+        "obtenido": 10,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-001-E4",
+        "variante": "correcta",
+        "esperado": 10,
+        "obtenido": 10,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-001-E5",
+        "variante": "correcta",
+        "esperado": 10,
+        "obtenido": 10,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-002-E1",
+        "variante": "parcial",
+        "esperado": 6,
+        "obtenido": 4,
+        "error_abs": 2,
+        "categoria_ok": false,
+        "within_1": false
+      },
+      {
+        "id": "ALU-002-E2",
+        "variante": "parcial",
+        "esperado": 6,
+        "obtenido": 4,
+        "error_abs": 2,
+        "categoria_ok": false,
+        "within_1": false
+      },
+      {
+        "id": "ALU-002-E3",
+        "variante": "parcial",
+        "esperado": 6,
+        "obtenido": 4,
+        "error_abs": 2,
+        "categoria_ok": false,
+        "within_1": false
+      },
+      {
+        "id": "ALU-002-E4",
+        "variante": "parcial",
+        "esperado": 6,
+        "obtenido": 4,
+        "error_abs": 2,
+        "categoria_ok": false,
+        "within_1": false
+      },
+      {
+        "id": "ALU-002-E5",
+        "variante": "parcial",
+        "esperado": 6,
+        "obtenido": 5,
+        "error_abs": 1,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-003-E1",
+        "variante": "incorrecta",
+        "esperado": 0,
+        "obtenido": 2,
+        "error_abs": 2,
+        "categoria_ok": true,
+        "within_1": false
+      },
+      {
+        "id": "ALU-003-E2",
+        "variante": "incorrecta",
+        "esperado": 0,
+        "obtenido": 0,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-003-E3",
+        "variante": "incorrecta",
+        "esperado": 0,
+        "obtenido": 0,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-003-E4",
+        "variante": "incorrecta",
+        "esperado": 0,
+        "obtenido": 0,
+        "error_abs": 0,
+        "categoria_ok": true,
+        "within_1": true
+      },
+      {
+        "id": "ALU-003-E5",
+        "variante": "incorrecta",
+        "esperado": 0,
+        "obtenido": 5,
+        "error_abs": 5,
+        "categoria_ok": false,
+        "within_1": false
+      }
+    ]
+  },
+  "salida_cruda": "{\"filas\": [[1, 4, 3, 3], [2, 4, 3, 3], [3, 4, 3, 3], [4, 4, \n3, 3], [5, 4, 3, 3], [6, 2, 1, 1], [7, 2, 1, 1], [8, 2, 1, 1], [9, 2, 1, 1], [10, 3, 1, 1], [11, 2, 0, 0], [12, 0, 0, 0], [13, 0, 0, 0], [14, 0, 0, 0], [15, 3, 1, 1]]}"
+}

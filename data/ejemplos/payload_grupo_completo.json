@@ -1,0 +1,507 @@
+{
+  "nombre_grupo": "Bioquimica",
+  "fecha_parcial": "2026-12-11",
+  "rubrica_id": "Bioquimica",
+  "respuestas": [
+    {
+      "id_alumno": "ALU-001",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-001",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-001",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-001",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-001",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-002",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-002",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-002",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-002",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-002",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-003",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-003",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-003",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-003",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-003",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-004",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-004",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-004",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-004",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-004",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-005",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-005",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-005",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-005",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-005",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-006",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-006",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-006",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-006",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-006",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-007",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-007",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-007",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-007",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-007",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-008",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-008",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-008",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-008",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-008",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-009",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-009",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-009",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-009",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-009",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-010",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-010",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-010",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-010",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-010",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-011",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-011",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-011",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-011",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-011",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-012",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-012",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-012",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-012",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-012",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-013",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-013",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-013",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-013",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-013",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-014",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-014",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-014",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-014",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-014",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-015",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-015",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-015",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-015",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-015",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-016",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-016",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-016",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-016",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-016",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-017",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-017",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-017",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-017",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-017",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-018",
+      "respuesta": "Los covalentes unen los aminoácidos y los no covalentes forman la membrana celular; por eso la proteína queda rígida y no cambia de forma.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-018",
+      "respuesta": "Es la zona que se destruye cuando choca con el sustrato para liberar la energía que necesita la célula.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-018",
+      "respuesta": "El ATP y el NAD+ son lo mismo: dos nombres para la molécula que guarda energía en la célula.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-018",
+      "respuesta": "El ADN tiene uracilo y una sola cadena para salir del núcleo; el ARN tiene timina y doble cadena para guardar los genes.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-018",
+      "respuesta": "Los buffers hacen que la sangre tenga siempre pH 7.0 exacto y que las enzimas no se desnaturalicen.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-019",
+      "respuesta": "Los enlaces covalentes (por ejemplo el peptídico) son fuertes y mantienen la secuencia; los no covalentes (puentes de hidrógeno, interacciones hidrofóbicas) son más débiles y reversibles, y permiten el plegamiento y la flexibilidad de la proteína.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-019",
+      "respuesta": "El sitio activo es la región donde se une el sustrato; la enzima lo acomoda y baja la energía de activación, acelera la reacción y queda intacta para reutilizarse.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-019",
+      "respuesta": "El ATP transfiere energía al romper sus enlaces fosfato; el NAD+ transporta electrones desde los nutrientes hacia la cadena respiratoria, donde se produce más ATP.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-019",
+      "respuesta": "El ADN tiene desoxirribosa, timina y doble cadena, lo que lo hace estable para guardar la información; el ARN tiene ribosa, uracilo y una cadena, adecuado para copiar y sintetizar proteínas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-019",
+      "respuesta": "Los amortiguadores captan o liberan protones H+ para evitar cambios bruscos de pH; así conservan las cargas de las proteínas y evitan su desnaturalización.",
+      "ejercicio": 5
+    },
+    {
+      "id_alumno": "ALU-020",
+      "respuesta": "Los covalentes son los enlaces fuertes de la proteína y los no covalentes son los débiles, pero no explico qué papel tiene cada uno en la estructura.",
+      "ejercicio": 1
+    },
+    {
+      "id_alumno": "ALU-020",
+      "respuesta": "Es la parte de la enzima donde entra el sustrato y hace que la reacción vaya más rápido, aunque no explico cómo se conserva la enzima.",
+      "ejercicio": 2
+    },
+    {
+      "id_alumno": "ALU-020",
+      "respuesta": "El ATP guarda energía y el NAD+ también participa en el metabolismo, pero no distingo bien sus funciones.",
+      "ejercicio": 3
+    },
+    {
+      "id_alumno": "ALU-020",
+      "respuesta": "El ADN guarda la información y el ARN la copia, pero no recuerdo bien las diferencias de azúcar, base y número de cadenas.",
+      "ejercicio": 4
+    },
+    {
+      "id_alumno": "ALU-020",
+      "respuesta": "Los buffers mantienen el pH estable para que las enzimas funcionen, aunque no explico el mecanismo de captura de protones.",
+      "ejercicio": 5
+    }
+  ]
+}

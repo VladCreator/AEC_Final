@@ -1,0 +1,4 @@
+Descargando Qwen/Qwen3-4B-Instruct-2507 @ cdbee75f17c01a7cc42f958dc650907174af0554
+Destino: /Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/models/qwen3-4b-instruct-2507-fp16
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 23.78it/s]Fetching 13 files:  69%|██████▉   | 9/13 [00:20<00:00, 23.78it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:25<00:09,  3.29s/it]Fetching 13 files:  85%|████████▍ | 11/13 [01:22<00:23, 11.80s/it]

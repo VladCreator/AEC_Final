@@ -1,0 +1,44 @@
+# ── Secretos ────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+secrets/
+*service-account*.json
+*credentials*.json
+
+# ── Entornos locales ────────────────────────────────────────────────────────
+.venv/
+.tools/
+.python/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ── Bases de datos con estado o datos de alumnos ───────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+memoria_agente.db
+memoria_prueba.db
+
+# ── Material del curso (PDFs/DOCX/notebooks): local, no se publica ─────────
+docs/
+
+# ── Sistema operativo ───────────────────────────────────────────────────────
+.DS_Store
+
+# Evidencia cruda de trabajo (no se publica)
+docs/evidencias_u4/
+
+# Reporte final: se entrega por separado y no se publica (datos personales)
+/reporte/
+
+# ── U5: entorno, pesos, caché y runtime (no se publican) ────────────────────
+.venv*/
+models/
+.cache/hf/
+data/runtime/
+
+# Metadatos de build/editable install
+*.egg-info/

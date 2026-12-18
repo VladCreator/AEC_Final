@@ -1,0 +1,62 @@
+ZIP=/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/dist/aec-local-u5-0.1.0.zip
+ZIP_SHA256=28584863886111f69aebcbb93d99ef9860c42f178b4356a5392677ba1550793c
+CLEAN=/tmp/aec-u5-video.F9nLIh
+WARNING: The directory '/Users/vlad/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+WARNING: The directory '/Users/vlad/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+WARNING: The directory '/Users/vlad/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Política: OK
+Skills validadas: calcular_puntajes, calificar_respuestas, detectar_patrones, leer_banco_preguntas, notificar_docente, registrar_calificacion
+Modelo configurado: Qwen/Qwen3-4B-Instruct-2507 → models/qwen3-4b-instruct-2507-int4-ov
+Modelo local: OK · SHA-256 en caché local: 22d6fffb4bd99861… (forzar con --rehash)
+Auditoría: OK · archivo inexistente
+----------------------------------------------------------------------
+Ran 22 tests in 0.099s
+
+OK
+AEC Local · agente evaluador de ciencias
+  Modelo: Qwen/Qwen3-4B-Instruct-2507 · OpenVINO IR INT4
+  Dispositivo: CPU · red externa bloqueada: sí
+  Modo: por grupo · identificador de corrida: clean-install-final
+Cargando modelo local...
+Modelo cargado en 28.77 s
+
+Identificador de corrida: clean-install-final
+Validación de la lista oficial: OK 3/20
+Acciones planificadas: Detectar patrones de error; Preparar el registro de la calificación
+
+Calificación preliminar (15 respuestas):
+  Alumno     Ejercicio   Procedimiento   Resultado   Justificación   Total
+  ALU-001    1           4/4             3/3         3/3             10/10
+  ALU-001    2           4/4             3/3         3/3             10/10
+  ALU-001    3           4/4             3/3         3/3             10/10
+  ALU-001    4           4/4             3/3         3/3             10/10
+  ALU-001    5           4/4             3/3         3/3             10/10
+  ALU-002    1           2/4             1/3         1/3             4/10
+  ALU-002    2           2/4             1/3         1/3             4/10
+  ALU-002    3           2/4             1/3         1/3             4/10
+  ALU-002    4           2/4             1/3         1/3             4/10
+  ALU-002    5           3/4             1/3         1/3             5/10
+  ALU-003    1           2/4             0/3         0/3             2/10
+  ALU-003    2           0/4             0/3         0/3             0/10
+  ALU-003    3           0/4             0/3         0/3             0/10
+  ALU-003    4           0/4             0/3         0/3             0/10
+  ALU-003    5           3/4             1/3         1/3             5/10
+
+Promedio del grupo: 5.2/10
+Promedio por criterio:
+  Resultado: 46.7% (15 respuestas)
+  Justificación: 46.7% (15 respuestas)
+  Procedimiento: 60.0% (15 respuestas)
+Criterios que conviene reforzar: Resultado, Justificación, Procedimiento
+
+Registro local: Calificación registrada en la base de datos local (solo se añaden filas).
+
+Tiempo de ejecución del agente (sin espera humana): 82.46 s
+Tiempo total de la corrida (incluye espera humana): 82.46 s
+Evaluador (modelo): 76.56 s
+Planificador (modelo): 5.82 s
+Memoria máxima del proceso: 8369.7 MB
+Auditoría: /private/tmp/aec-u5-video.F9nLIh/aec-local-u5-0.1.0/data/runtime/auditoria/events.jsonl
+  Verificación: correcta · 15 eventos verificados
+  Tiempo total de la corrida: 82.46 s
+CLEAN_INSTALL_OK=/tmp/aec-u5-video.F9nLIh

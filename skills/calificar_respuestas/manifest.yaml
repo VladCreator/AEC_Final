@@ -1,0 +1,6 @@
+nombre: calificar_respuestas
+version: 1
+nivel: 1
+aprobacion_humana: false
+descripcion: Califica cada respuesta con el modelo local contra la rúbrica.
+instrucciones: SKILL.md

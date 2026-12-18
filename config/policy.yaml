@@ -1,0 +1,58 @@
+# AEC Local U5 · política como configuración
+# Lo que está en `bloqueado` exige re-sellar (policy.lock) y revisión.
+# Lo que está en `ajustable` se puede cambiar dentro de los límites sin re-sellar.
+version: 1
+bloqueado:
+  perfil: local
+  permitir_red_externa: false
+  telemetria: false
+  dispositivo: CPU
+  modelo_id: Qwen/Qwen3-4B-Instruct-2507
+  modelo_formato: OpenVINO IR INT4
+  modelo_ruta: models/qwen3-4b-instruct-2507-int4-ov
+  modelo_sha256: 22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0
+  contexto_max: 8192
+  aprobacion_humana_min: 3
+  dominios_permitidos: []
+  panel_host: 127.0.0.1
+  panel_puerto: 8765
+  skills_permitidas:
+  - leer_banco_preguntas
+  - calificar_respuestas
+  - calcular_puntajes
+  - detectar_patrones
+  - registrar_calificacion
+  - notificar_docente
+  niveles:
+    leer_banco_preguntas: 1
+    calificar_respuestas: 1
+    calcular_puntajes: 1
+    detectar_patrones: 1
+    registrar_calificacion: 3
+    notificar_docente: 3
+  limites_por_corrida:
+    leer_banco_preguntas: 2
+    calificar_respuestas: 1
+    calcular_puntajes: 3
+    detectar_patrones: 1
+    registrar_calificacion: 1
+    notificar_docente: 1
+  rutas:
+    banco_preguntas: data/seed/Banco_Preguntas.csv
+    lista_oficial: data/seed/Lista_Oficial.csv
+    sqlite: data/runtime/aec.sqlite
+    auditoria: data/runtime/auditoria/events.jsonl
+    outbox: data/runtime/outbox
+ajustable:
+  max_new_tokens:
+    valor: 512
+    min: 128
+    max: 1024
+  hilos:
+    valor: 0
+    min: 0
+    max: 10
+  limite_pasos:
+    valor: 12
+    min: 1
+    max: 20

@@ -1,0 +1,99 @@
+AEC Local · demo de dos corridas
+modelo: Qwen/Qwen3-4B-Instruct-2507 · OpenVINO IR INT4 · CPU
+skills validadas: calcular_puntajes, calificar_respuestas, detectar_patrones, leer_banco_preguntas, notificar_docente, registrar_calificacion
+red externa bloqueada: True
+modelo cargado en 30.95 s
+
+================ CORRIDA 1/2 ================
+
+run_id: 33acfd1aa2f44e8ab16fc8389edb9209
+validación: OK 3/20
+acciones planificadas: detectar_patrones, registrar_calificacion
+
+Calificación preliminar (15 respuestas):
+  id              P  R  J  total
+  ALU-001-E1      4  3  3   10/10
+  ALU-001-E2      4  3  3   10/10
+  ALU-001-E3      4  3  3   10/10
+  ALU-001-E4      4  3  3   10/10
+  ALU-001-E5      4  3  3   10/10
+  ALU-002-E1      2  1  1   4/10
+  ALU-002-E2      2  1  1   4/10
+  ALU-002-E3      2  1  1   4/10
+  ALU-002-E4      2  1  1   4/10
+  ALU-002-E5      3  1  1   5/10
+  ALU-003-E1      2  0  0   2/10
+  ALU-003-E2      0  0  0   0/10
+  ALU-003-E3      0  0  0   0/10
+  ALU-003-E4      0  0  0   0/10
+  ALU-003-E5      3  1  1   5/10
+
+Promedio grupal: 5.2/10
+Criterios por porcentaje:
+  resultado: 46.7% (n=15)
+  justificacion: 46.7% (n=15)
+  procedimiento: 60.0% (n=15)
+Criterios débiles: resultado, justificacion, procedimiento
+
+Registro local:
+{
+  "registrado": true,
+  "duplicado": false,
+  "destino": "sqlite_local"
+}
+
+Latencia del pipeline (sin espera humana): 73.7 s
+Tiempo total de la corrida (incluye espera humana): 73.7 s
+Evaluador (modelo): 67.47 s
+Planificador (modelo): 6.11 s
+RSS pico del proceso: 8642.8 MB
+auditoría: OK · 14 eventos verificados
+
+================ CORRIDA 2/2 ================
+
+run_id: 173b854f5d514b0990e10823fa8067e6
+validación: OK 3/20
+acciones planificadas: detectar_patrones, registrar_calificacion
+
+Calificación preliminar (15 respuestas):
+  id              P  R  J  total
+  ALU-001-E1      4  3  3   10/10
+  ALU-001-E2      4  3  3   10/10
+  ALU-001-E3      4  3  3   10/10
+  ALU-001-E4      4  3  3   10/10
+  ALU-001-E5      4  3  3   10/10
+  ALU-002-E1      2  1  1   4/10
+  ALU-002-E2      2  1  1   4/10
+  ALU-002-E3      2  1  1   4/10
+  ALU-002-E4      2  1  1   4/10
+  ALU-002-E5      3  1  1   5/10
+  ALU-003-E1      2  0  0   2/10
+  ALU-003-E2      0  0  0   0/10
+  ALU-003-E3      0  0  0   0/10
+  ALU-003-E4      0  0  0   0/10
+  ALU-003-E5      3  1  1   5/10
+
+Promedio grupal: 5.2/10
+Criterios por porcentaje:
+  resultado: 46.7% (n=15)
+  justificacion: 46.7% (n=15)
+  procedimiento: 60.0% (n=15)
+Criterios débiles: resultado, justificacion, procedimiento
+
+Registro local:
+{
+  "registrado": false,
+  "duplicado": true,
+  "destino": "sin_cambios"
+}
+
+Latencia del pipeline (sin espera humana): 53.14 s
+Tiempo total de la corrida (incluye espera humana): 53.14 s
+Evaluador (modelo): 46.55 s
+Planificador (modelo): 6.55 s
+RSS pico del proceso: 8651.5 MB
+auditoría: OK · 28 eventos verificados
+
+=== RESUMEN ===
+corrida 1: ok=True run_id=33acfd1aa2f44e8ab16fc8389edb9209 latencia_total=73.7 s modelo=67.47 s
+corrida 2: ok=True run_id=173b854f5d514b0990e10823fa8067e6 latencia_total=53.14 s modelo=46.55 s

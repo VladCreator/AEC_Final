@@ -1,0 +1,4 @@
+# Artefactos de release: no se incluyen dentro del propio zip
+dist export-ignore
+SHA256SUMS export-ignore
+reporte export-ignore

@@ -1,0 +1,262 @@
+{
+  "ok": true,
+  "run_id": "per-alumno-final",
+  "validacion_lista": "OK 3/20 · aprobados 3/3",
+  "acciones": [
+    "detectar_patrones",
+    "registrar_calificacion"
+  ],
+  "calculo": {
+    "evaluaciones": [
+      {
+        "id": "ALU-001-E1",
+        "id_alumno": "ALU-001",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E2",
+        "id_alumno": "ALU-001",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E3",
+        "id_alumno": "ALU-001",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E4",
+        "id_alumno": "ALU-001",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E5",
+        "id_alumno": "ALU-001",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E1",
+        "id_alumno": "ALU-002",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E2",
+        "id_alumno": "ALU-002",
+        "ejercicio": 2,
+        "procedimiento": 1,
+        "resultado": 1,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E3",
+        "id_alumno": "ALU-002",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E4",
+        "id_alumno": "ALU-002",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E5",
+        "id_alumno": "ALU-002",
+        "ejercicio": 5,
+        "procedimiento": 1,
+        "resultado": 2,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E1",
+        "id_alumno": "ALU-003",
+        "ejercicio": 1,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E2",
+        "id_alumno": "ALU-003",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E3",
+        "id_alumno": "ALU-003",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E4",
+        "id_alumno": "ALU-003",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E5",
+        "id_alumno": "ALU-003",
+        "ejercicio": 5,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      }
+    ],
+    "promedio_grupal": 4.33,
+    "total_evaluaciones": 15
+  },
+  "analitica": {
+    "promedio_grupal": 4.33,
+    "top_3_debiles": [
+      "justificacion",
+      "procedimiento",
+      "resultado"
+    ],
+    "por_criterio": [
+      {
+        "criterio": "justificacion",
+        "promedio_pct": 40.0,
+        "n": 15
+      },
+      {
+        "criterio": "procedimiento",
+        "promedio_pct": 43.3,
+        "n": 15
+      },
+      {
+        "criterio": "resultado",
+        "promedio_pct": 46.7,
+        "n": 15
+      }
+    ],
+    "total_evaluaciones": 15
+  },
+  "registro": {
+    "registrado": false,
+    "duplicado": true,
+    "destino": "sin_cambios"
+  },
+  "aviso": null,
+  "aprobaciones_alumno": [
+    {
+      "id_alumno": "ALU-001",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-002",
+      "aprobado": true
+    },
+    {
+      "id_alumno": "ALU-003",
+      "aprobado": true
+    }
+  ],
+  "fallos": [],
+  "meta_modelo": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "structured_output": true,
+    "carga_s": 20.49,
+    "generacion_s": 43.58,
+    "llamadas_evaluador": 3,
+    "detalle_alumnos": [
+      {
+        "id_alumno": "ALU-001",
+        "generacion_s": 15.3,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-002",
+        "generacion_s": 14.41,
+        "intento": 1,
+        "respuestas": 5
+      },
+      {
+        "id_alumno": "ALU-003",
+        "generacion_s": 13.87,
+        "intento": 1,
+        "respuestas": 5
+      }
+    ]
+  },
+  "meta_plan": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/tmp/aec-models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 20.49,
+    "generacion_s": 16.68,
+    "salida_cruda": "{\n  \"acciones\": [\n    \"detectar_patrones\",\n    \"registrar_calificacion\"\n  ]\n}",
+    "intento": 1
+  },
+  "modo": "alumno",
+  "latencia_total_s": 60.42,
+  "latencia_sin_aprobacion_s": 60.42,
+  "tiempo_aprobacion_s": 0.0,
+  "carga_modelo_s": 20.82,
+  "rss_pico_mb": 10064.1,
+  "auditoria": "/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/data/runtime/auditoria/events.jsonl",
+  "tiempo_total_s": 60.42
+}

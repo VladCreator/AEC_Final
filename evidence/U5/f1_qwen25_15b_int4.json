@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-12-15T22:23:07-0800",
+  "modelo": "models/qwen2.5-1.5b-instruct-int4-ov",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "carga_s": 7.792,
+  "generacion_s": 4.158,
+  "max_new_tokens": 60,
+  "rss_pico_mb": 6519.8,
+  "texto": "Una enzima es un compuesto!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+}

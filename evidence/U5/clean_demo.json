@@ -1,0 +1,231 @@
+{
+  "ok": true,
+  "run_id": "clean-install-final",
+  "validacion_lista": "OK 3/20",
+  "acciones": [
+    "detectar_patrones",
+    "registrar_calificacion"
+  ],
+  "calculo": {
+    "evaluaciones": [
+      {
+        "id": "ALU-001-E1",
+        "id_alumno": "ALU-001",
+        "ejercicio": 1,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E2",
+        "id_alumno": "ALU-001",
+        "ejercicio": 2,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E3",
+        "id_alumno": "ALU-001",
+        "ejercicio": 3,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E4",
+        "id_alumno": "ALU-001",
+        "ejercicio": 4,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-001-E5",
+        "id_alumno": "ALU-001",
+        "ejercicio": 5,
+        "procedimiento": 4,
+        "resultado": 3,
+        "justificacion": 3,
+        "puntaje_preliminar": 10,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E1",
+        "id_alumno": "ALU-002",
+        "ejercicio": 1,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E2",
+        "id_alumno": "ALU-002",
+        "ejercicio": 2,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E3",
+        "id_alumno": "ALU-002",
+        "ejercicio": 3,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E4",
+        "id_alumno": "ALU-002",
+        "ejercicio": 4,
+        "procedimiento": 2,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 4,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-002-E5",
+        "id_alumno": "ALU-002",
+        "ejercicio": 5,
+        "procedimiento": 3,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E1",
+        "id_alumno": "ALU-003",
+        "ejercicio": 1,
+        "procedimiento": 2,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 2,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E2",
+        "id_alumno": "ALU-003",
+        "ejercicio": 2,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E3",
+        "id_alumno": "ALU-003",
+        "ejercicio": 3,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E4",
+        "id_alumno": "ALU-003",
+        "ejercicio": 4,
+        "procedimiento": 0,
+        "resultado": 0,
+        "justificacion": 0,
+        "puntaje_preliminar": 0,
+        "max_total": 10
+      },
+      {
+        "id": "ALU-003-E5",
+        "id_alumno": "ALU-003",
+        "ejercicio": 5,
+        "procedimiento": 3,
+        "resultado": 1,
+        "justificacion": 1,
+        "puntaje_preliminar": 5,
+        "max_total": 10
+      }
+    ],
+    "promedio_grupal": 5.2,
+    "total_evaluaciones": 15
+  },
+  "analitica": {
+    "promedio_grupal": 5.2,
+    "top_3_debiles": [
+      "resultado",
+      "justificacion",
+      "procedimiento"
+    ],
+    "por_criterio": [
+      {
+        "criterio": "resultado",
+        "promedio_pct": 46.7,
+        "n": 15
+      },
+      {
+        "criterio": "justificacion",
+        "promedio_pct": 46.7,
+        "n": 15
+      },
+      {
+        "criterio": "procedimiento",
+        "promedio_pct": 60.0,
+        "n": 15
+      }
+    ],
+    "total_evaluaciones": 15
+  },
+  "registro": {
+    "registrado": true,
+    "duplicado": false,
+    "destino": "sqlite_local"
+  },
+  "aviso": null,
+  "latencia_total_s": 82.46,
+  "meta_modelo": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 24.51,
+    "generacion_s": 76.56,
+    "salida_cruda": "{\"filas\": [[1, 4, 3, 3], [2, 4, 3, 3], [3, 4, 3, 3], [4, 4, \n3, 3], [5, 4, 3, 3], [6, 2, 1, 1], [7, 2, 1, 1], [8, 2, 1, 1], [9, 2, 1, 1], [10, 3, 1, 1], [11, 2, 0, 0], [12, 0, 0, 0], [13, 0, 0, 0], [14, 0, 0, 0], [15, 3, 1, 1]]}",
+    "intento": 1
+  },
+  "meta_plan": {
+    "modelo": "Qwen/Qwen3-4B-Instruct-2507",
+    "ruta": "/Volumes/Mac_Ext/Vlad/Workspaces/GenAI_Intel/Bloque5/Final/models/qwen3-4b-instruct-2507-int4-ov",
+    "dispositivo": "CPU",
+    "formato": "OpenVINO IR INT4",
+    "modelo_sha256": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0",
+    "structured_output": true,
+    "precision_hint": "default",
+    "carga_s": 24.51,
+    "generacion_s": 5.82,
+    "salida_cruda": "{\n  \"acciones\": [\n    \"detectar_patrones\",\n    \"registrar_calificacion\"\n  ]\n}",
+    "intento": 1
+  },
+  "meta_retro": null,
+  "latencia_sin_aprobacion_s": 82.46,
+  "tiempo_aprobacion_s": 0.0,
+  "carga_modelo_s": 28.77,
+  "rss_pico_mb": 8369.7,
+  "auditoria": "/private/tmp/aec-u5-video.F9nLIh/aec-local-u5-0.1.0/data/runtime/auditoria/events.jsonl",
+  "tiempo_total_s": 82.46
+}

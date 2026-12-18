@@ -1,0 +1,285 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c80601c3-1a6d-43e1-a254-d085b9218f75",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T07:57:26.433302+00:00",
+    "tools": [
+      {
+        "vendor": "AEC Local",
+        "name": "generar_sbom.py",
+        "version": "0.1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "aec-local-u5@0.1.0",
+      "name": "aec-local-u5",
+      "version": "0.1.0",
+      "description": "AEC Local: agente evaluador de ciencias con OpenVINO en CPU, offline-capable",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/aec-local-u5@0.1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Fundamental package for array computing in Python"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Core functionality for Pydantic validation and serialization"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "name": "openvino-telemetry",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "OSI Approved :: Apache Software License"
+          }
+        }
+      ],
+      "description": "OpenVINO™ Telemetry package for sending statistics with user's consent, used in combination with other OpenVINO™ packages."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "name": "openvino-tokenizers",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Convert tokenizers into OpenVINO models"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Runtime typing introspection tools"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Reusable constraint types to use with typing.Annotated"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.5",
+      "name": "PyYAML",
+      "version": "6.0.5",
+      "purl": "pkg:pypi/pyyaml@6.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "description": "YAML parser and emitter for Python"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pip@26.3.1",
+      "name": "pip",
+      "version": "26.3.1",
+      "purl": "pkg:pypi/pip@26.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "The PyPA recommended tool for installing Python packages."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Backported and Experimental Type Hints for Python 3.9+"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "name": "openvino-genai",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "Library of the most popular Generative AI model pipelines, optimized execution methods, and samples"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino@2026.5.1",
+      "name": "openvino",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino@2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "NOASSERTION"
+          }
+        }
+      ],
+      "description": "OpenVINO(TM) Runtime"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psutil@7.2.2",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Cross-platform lib for process and system monitoring."
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "modelo/qwen3-4b-instruct-2507-int4-ov",
+      "name": "Qwen3-4B-Instruct-2507 (OpenVINO IR INT4)",
+      "version": "revision-cdbee75f17c01a7cc42f958dc650907174af0554-int4",
+      "description": "Pesos convertidos localmente; no se distribuyen en el repositorio.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aec:modelo_id",
+          "value": "Qwen/Qwen3-4B-Instruct-2507"
+        },
+        {
+          "name": "aec:dispositivo",
+          "value": "CPU"
+        },
+        {
+          "name": "aec:formato",
+          "value": "OpenVINO IR INT4"
+        },
+        {
+          "name": "aec:hash_esperado",
+          "value": "22d6fffb4bd998613697b5d8594ff59a2d96af516b3015d48a988c47ce7aa7b0"
+        },
+        {
+          "name": "aec:ruta",
+          "value": "models/qwen3-4b-instruct-2507-int4-ov"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "aec-local-u5@0.1.0",
+      "dependsOn": [
+        "pkg:pypi/numpy@2.5.5",
+        "pkg:pypi/pydantic-core@2.50.5",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/openvino-telemetry@2026.5.1",
+        "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+        "pkg:pypi/typing-inspection@0.4.5",
+        "pkg:pypi/annotated-types@0.8.0",
+        "pkg:pypi/pyyaml@6.0.5",
+        "pkg:pypi/pip@26.3.1",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/openvino-genai@2026.5.1.0",
+        "pkg:pypi/openvino@2026.5.1",
+        "pkg:pypi/psutil@7.2.2",
+        "modelo/qwen3-4b-instruct-2507-int4-ov"
+      ]
+    }
+  ]
+}

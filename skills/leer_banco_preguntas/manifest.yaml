@@ -1,0 +1,6 @@
+nombre: leer_banco_preguntas
+version: 1
+nivel: 1
+aprobacion_humana: false
+descripcion: Lee la rúbrica maestra y las preguntas del CSV local.
+instrucciones: SKILL.md

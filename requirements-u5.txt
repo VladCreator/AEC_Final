@@ -1,0 +1,7 @@
+# AEC Local U5 · dependencias de ejecución (Python 3.12)
+# El modelo NO se instala por pip; se descarga y convierte con scripts/u5.
+openvino==2026.5.1
+openvino-genai==2026.5.1
+pydantic==2.14.4
+PyYAML==6.0.5
+psutil==7.2.2
